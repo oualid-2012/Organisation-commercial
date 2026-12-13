@@ -211,7 +211,11 @@ export function GlobeCrmApp() {
 
   const filteredBusinesses = useMemo(() => {
     const q = searchTerm.trim().toLowerCase();
+    const seen = new Set<string>();
     return businesses.filter((b) => {
+      const dedupeKey = `${b.name.trim().toLowerCase()}|${b.latitude.toFixed(4)}|${b.longitude.toFixed(4)}`;
+      if (seen.has(dedupeKey)) return false;
+      seen.add(dedupeKey);
       if (selectedCity !== "All" && b.city !== selectedCity) return false;
       if (selectedCategory !== "All" && b.category !== selectedCategory)
         return false;

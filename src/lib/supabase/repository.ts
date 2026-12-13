@@ -216,7 +216,28 @@ export class SupabaseCrmRepository implements CrmRepository {
     const supabase = getSupabaseBrowserClient();
     const actorId = await this.getCurrentUserId();
 
-    const rows = inputs.map((input) => ({
+    // Fetch existing businesses to prevent duplicate imports
+    const { data: existingData } = await supabase
+      .from("businesses")
+      .select("name, latitude, longitude");
+
+    const seen = new Set<string>(
+      (existingData ?? []).map(
+        (b: { name: string; latitude: number; longitude: number }) =>
+          `${b.name.trim().toLowerCase()}|${Number(b.latitude).toFixed(4)}|${Number(b.longitude).toFixed(4)}`
+      )
+    );
+
+    const uniqueInputs = inputs.filter((input) => {
+      const key = `${input.name.trim().toLowerCase()}|${input.latitude.toFixed(4)}|${input.longitude.toFixed(4)}`;
+      if (seen.has(key)) return false;
+      seen.add(key);
+      return true;
+    });
+
+    if (uniqueInputs.length === 0) return [];
+
+    const rows = uniqueInputs.map((input) => ({
       ...input,
       is_demo: Boolean(input.is_demo),
       created_by: actorId,
