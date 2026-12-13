@@ -1,6 +1,6 @@
 import type { Business } from "@/types/crm";
 
-// Verified Google Maps locations imported from asset/localisation farfumrie.xlsx (120 businesses)
+// Verified Google Maps locations imported from asset/localisation farfumrie - google.csv (219 unique businesses)
 export const PARFUMERIES_BUSINESSES: Business[] = [
   {
     "id": "50000000-0000-4000-8000-000000000001",
@@ -16,8 +16,8 @@ export const PARFUMERIES_BUSINESSES: Business[] = [
     "description": "Note: 4.9/5 (55 avis) — Meilleur",
     "is_demo": false,
     "created_by": null,
-    "created_at": "2026-12-13T14:32:27.338Z",
-    "updated_at": "2026-12-13T14:32:27.338Z"
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
   },
   {
     "id": "50000000-0000-4000-8000-000000000002",
@@ -33,8 +33,8 @@ export const PARFUMERIES_BUSINESSES: Business[] = [
     "description": "Note: 4.8/5 (24 avis) — Produits originaux, très bon service",
     "is_demo": false,
     "created_by": null,
-    "created_at": "2026-12-13T14:32:27.338Z",
-    "updated_at": "2026-12-13T14:32:27.338Z"
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
   },
   {
     "id": "50000000-0000-4000-8000-000000000003",
@@ -50,8 +50,8 @@ export const PARFUMERIES_BUSINESSES: Business[] = [
     "description": "Note: 4.9/5 (116 avis)",
     "is_demo": false,
     "created_by": null,
-    "created_at": "2026-12-13T14:32:27.338Z",
-    "updated_at": "2026-12-13T14:32:27.338Z"
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
   },
   {
     "id": "50000000-0000-4000-8000-000000000004",
@@ -67,8 +67,8 @@ export const PARFUMERIES_BUSINESSES: Business[] = [
     "description": "Note: 4.9/5 (203 avis) — Très belle",
     "is_demo": false,
     "created_by": null,
-    "created_at": "2026-12-13T14:32:27.338Z",
-    "updated_at": "2026-12-13T14:32:27.338Z"
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
   },
   {
     "id": "50000000-0000-4000-8000-000000000005",
@@ -84,8 +84,8 @@ export const PARFUMERIES_BUSINESSES: Business[] = [
     "description": "Note: 4.5/5 (30 avis) — Excellent rapport qualité prix, service au top 👌",
     "is_demo": false,
     "created_by": null,
-    "created_at": "2026-12-13T14:32:27.338Z",
-    "updated_at": "2026-12-13T14:32:27.338Z"
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
   },
   {
     "id": "50000000-0000-4000-8000-000000000006",
@@ -101,8 +101,8 @@ export const PARFUMERIES_BUSINESSES: Business[] = [
     "description": "Note: 4.9/5 (581 avis) — Une excellente",
     "is_demo": false,
     "created_by": null,
-    "created_at": "2026-12-13T14:32:27.338Z",
-    "updated_at": "2026-12-13T14:32:27.338Z"
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
   },
   {
     "id": "50000000-0000-4000-8000-000000000007",
@@ -118,8 +118,8 @@ export const PARFUMERIES_BUSINESSES: Business[] = [
     "description": "Note: 5/5 (16 avis) — Des senteurs élégantes, agréables et un excellent rapport qualité-prix.",
     "is_demo": false,
     "created_by": null,
-    "created_at": "2026-12-13T14:32:27.338Z",
-    "updated_at": "2026-12-13T14:32:27.338Z"
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
   },
   {
     "id": "50000000-0000-4000-8000-000000000008",
@@ -135,8 +135,8 @@ export const PARFUMERIES_BUSINESSES: Business[] = [
     "description": "Note: 4.9/5 (12 avis) — Bon service chez abdo",
     "is_demo": false,
     "created_by": null,
-    "created_at": "2026-12-13T14:32:27.338Z",
-    "updated_at": "2026-12-13T14:32:27.338Z"
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
   },
   {
     "id": "50000000-0000-4000-8000-000000000009",
@@ -152,8 +152,8 @@ export const PARFUMERIES_BUSINESSES: Business[] = [
     "description": "Note: 4.5/5 (36 avis) — Service toppppp et produits originaux je suis trop satisfaite",
     "is_demo": false,
     "created_by": null,
-    "created_at": "2026-12-13T14:32:27.338Z",
-    "updated_at": "2026-12-13T14:32:27.338Z"
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
   },
   {
     "id": "50000000-0000-4000-8000-000000000010",
@@ -169,8 +169,8 @@ export const PARFUMERIES_BUSINESSES: Business[] = [
     "description": "Note: 4.4/5 (29 avis) — Retrait en magasin",
     "is_demo": false,
     "created_by": null,
-    "created_at": "2026-12-13T14:32:27.338Z",
-    "updated_at": "2026-12-13T14:32:27.338Z"
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
   },
   {
     "id": "50000000-0000-4000-8000-000000000011",
@@ -186,8 +186,8 @@ export const PARFUMERIES_BUSINESSES: Business[] = [
     "description": "Note: 5/5 (14 avis) — Je recommande l’artisan parfumeur 49dhs.",
     "is_demo": false,
     "created_by": null,
-    "created_at": "2026-12-13T14:32:27.338Z",
-    "updated_at": "2026-12-13T14:32:27.338Z"
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
   },
   {
     "id": "50000000-0000-4000-8000-000000000012",
@@ -203,8 +203,8 @@ export const PARFUMERIES_BUSINESSES: Business[] = [
     "description": "Note: 5/5 (2 avis) — Livraison",
     "is_demo": false,
     "created_by": null,
-    "created_at": "2026-12-13T14:32:27.338Z",
-    "updated_at": "2026-12-13T14:32:27.338Z"
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
   },
   {
     "id": "50000000-0000-4000-8000-000000000013",
@@ -220,8 +220,8 @@ export const PARFUMERIES_BUSINESSES: Business[] = [
     "description": "Note: 4.6/5 (66 avis) — La meilleure sur Agadir 👌🏻👌🏻 elle vend que des produits originaux",
     "is_demo": false,
     "created_by": null,
-    "created_at": "2026-12-13T14:32:27.338Z",
-    "updated_at": "2026-12-13T14:32:27.338Z"
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
   },
   {
     "id": "50000000-0000-4000-8000-000000000014",
@@ -237,8 +237,8 @@ export const PARFUMERIES_BUSINESSES: Business[] = [
     "description": "Note: 5/5 (3 avis)",
     "is_demo": false,
     "created_by": null,
-    "created_at": "2026-12-13T14:32:27.338Z",
-    "updated_at": "2026-12-13T14:32:27.338Z"
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
   },
   {
     "id": "50000000-0000-4000-8000-000000000015",
@@ -254,8 +254,8 @@ export const PARFUMERIES_BUSINESSES: Business[] = [
     "description": "Note: 5/5 (1 avis)",
     "is_demo": false,
     "created_by": null,
-    "created_at": "2026-12-13T14:32:27.338Z",
-    "updated_at": "2026-12-13T14:32:27.338Z"
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
   },
   {
     "id": "50000000-0000-4000-8000-000000000016",
@@ -271,8 +271,8 @@ export const PARFUMERIES_BUSINESSES: Business[] = [
     "description": "Note: 5/5 (5 avis)",
     "is_demo": false,
     "created_by": null,
-    "created_at": "2026-12-13T14:32:27.338Z",
-    "updated_at": "2026-12-13T14:32:27.338Z"
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
   },
   {
     "id": "50000000-0000-4000-8000-000000000017",
@@ -288,8 +288,8 @@ export const PARFUMERIES_BUSINESSES: Business[] = [
     "description": "Note: 5/5 (4 avis) — Livraison",
     "is_demo": false,
     "created_by": null,
-    "created_at": "2026-12-13T14:32:27.338Z",
-    "updated_at": "2026-12-13T14:32:27.338Z"
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
   },
   {
     "id": "50000000-0000-4000-8000-000000000018",
@@ -305,8 +305,8 @@ export const PARFUMERIES_BUSINESSES: Business[] = [
     "description": "Note: 5/5 (3 avis)",
     "is_demo": false,
     "created_by": null,
-    "created_at": "2026-12-13T14:32:27.338Z",
-    "updated_at": "2026-12-13T14:32:27.338Z"
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
   },
   {
     "id": "50000000-0000-4000-8000-000000000019",
@@ -322,8 +322,8 @@ export const PARFUMERIES_BUSINESSES: Business[] = [
     "description": "Note: 5/5 (8 avis)",
     "is_demo": false,
     "created_by": null,
-    "created_at": "2026-12-13T14:32:27.338Z",
-    "updated_at": "2026-12-13T14:32:27.338Z"
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
   },
   {
     "id": "50000000-0000-4000-8000-000000000020",
@@ -339,8 +339,8 @@ export const PARFUMERIES_BUSINESSES: Business[] = [
     "description": "Note: 4.8/5 (5 avis) — Livraison",
     "is_demo": false,
     "created_by": null,
-    "created_at": "2026-12-13T14:32:27.338Z",
-    "updated_at": "2026-12-13T14:32:27.338Z"
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
   },
   {
     "id": "50000000-0000-4000-8000-000000000021",
@@ -356,8 +356,8 @@ export const PARFUMERIES_BUSINESSES: Business[] = [
     "description": "Note: 5/5 (1 avis)",
     "is_demo": false,
     "created_by": null,
-    "created_at": "2026-12-13T14:32:27.338Z",
-    "updated_at": "2026-12-13T14:32:27.338Z"
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
   },
   {
     "id": "50000000-0000-4000-8000-000000000022",
@@ -373,8 +373,8 @@ export const PARFUMERIES_BUSINESSES: Business[] = [
     "description": "Note: 5/5 (2 avis)",
     "is_demo": false,
     "created_by": null,
-    "created_at": "2026-12-13T14:32:27.338Z",
-    "updated_at": "2026-12-13T14:32:27.338Z"
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
   },
   {
     "id": "50000000-0000-4000-8000-000000000023",
@@ -390,8 +390,8 @@ export const PARFUMERIES_BUSINESSES: Business[] = [
     "description": "Note: 3/5 (34 avis) — Livraison",
     "is_demo": false,
     "created_by": null,
-    "created_at": "2026-12-13T14:32:27.338Z",
-    "updated_at": "2026-12-13T14:32:27.338Z"
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
   },
   {
     "id": "50000000-0000-4000-8000-000000000024",
@@ -407,8 +407,8 @@ export const PARFUMERIES_BUSINESSES: Business[] = [
     "description": "Note: 5/5 (11 avis) — Achats en magasin",
     "is_demo": false,
     "created_by": null,
-    "created_at": "2026-12-13T14:32:27.338Z",
-    "updated_at": "2026-12-13T14:32:27.338Z"
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
   },
   {
     "id": "50000000-0000-4000-8000-000000000025",
@@ -424,8 +424,8 @@ export const PARFUMERIES_BUSINESSES: Business[] = [
     "description": "Note: 3/5 (9 avis)",
     "is_demo": false,
     "created_by": null,
-    "created_at": "2026-12-13T14:32:27.338Z",
-    "updated_at": "2026-12-13T14:32:27.338Z"
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
   },
   {
     "id": "50000000-0000-4000-8000-000000000026",
@@ -441,8 +441,8 @@ export const PARFUMERIES_BUSINESSES: Business[] = [
     "description": "Note: 4.6/5 (12 avis) — Apport qualité prix incomparable, meilleur place pour choisir ses parfums",
     "is_demo": false,
     "created_by": null,
-    "created_at": "2026-12-13T14:32:27.338Z",
-    "updated_at": "2026-12-13T14:32:27.338Z"
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
   },
   {
     "id": "50000000-0000-4000-8000-000000000027",
@@ -458,8 +458,8 @@ export const PARFUMERIES_BUSINESSES: Business[] = [
     "description": "Note: 5/5 (3 avis) — Livraison",
     "is_demo": false,
     "created_by": null,
-    "created_at": "2026-12-13T14:32:27.338Z",
-    "updated_at": "2026-12-13T14:32:27.338Z"
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
   },
   {
     "id": "50000000-0000-4000-8000-000000000028",
@@ -475,8 +475,8 @@ export const PARFUMERIES_BUSINESSES: Business[] = [
     "description": "Note: 5/5 (2 avis)",
     "is_demo": false,
     "created_by": null,
-    "created_at": "2026-12-13T14:32:27.338Z",
-    "updated_at": "2026-12-13T14:32:27.338Z"
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
   },
   {
     "id": "50000000-0000-4000-8000-000000000029",
@@ -492,8 +492,8 @@ export const PARFUMERIES_BUSINESSES: Business[] = [
     "description": "Note: 4.5/5 (2 avis) — Livraison",
     "is_demo": false,
     "created_by": null,
-    "created_at": "2026-12-13T14:32:27.338Z",
-    "updated_at": "2026-12-13T14:32:27.338Z"
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
   },
   {
     "id": "50000000-0000-4000-8000-000000000030",
@@ -509,8 +509,8 @@ export const PARFUMERIES_BUSINESSES: Business[] = [
     "description": "Achats en magasin",
     "is_demo": false,
     "created_by": null,
-    "created_at": "2026-12-13T14:32:27.338Z",
-    "updated_at": "2026-12-13T14:32:27.338Z"
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
   },
   {
     "id": "50000000-0000-4000-8000-000000000031",
@@ -526,8 +526,8 @@ export const PARFUMERIES_BUSINESSES: Business[] = [
     "description": "Note: 5/5 (2 avis) — Livraison",
     "is_demo": false,
     "created_by": null,
-    "created_at": "2026-12-13T14:32:27.338Z",
-    "updated_at": "2026-12-13T14:32:27.338Z"
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
   },
   {
     "id": "50000000-0000-4000-8000-000000000032",
@@ -543,8 +543,8 @@ export const PARFUMERIES_BUSINESSES: Business[] = [
     "description": "Note: 5/5 (1 avis) — Superbe boutique de parfums de luxe !",
     "is_demo": false,
     "created_by": null,
-    "created_at": "2026-12-13T14:32:27.338Z",
-    "updated_at": "2026-12-13T14:32:27.338Z"
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
   },
   {
     "id": "50000000-0000-4000-8000-000000000033",
@@ -560,8 +560,8 @@ export const PARFUMERIES_BUSINESSES: Business[] = [
     "description": "Note: 5/5 (17 avis) — Très belle",
     "is_demo": false,
     "created_by": null,
-    "created_at": "2026-12-13T14:32:27.338Z",
-    "updated_at": "2026-12-13T14:32:27.338Z"
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
   },
   {
     "id": "50000000-0000-4000-8000-000000000034",
@@ -577,8 +577,8 @@ export const PARFUMERIES_BUSINESSES: Business[] = [
     "description": "Note: 4/5 (4 avis) — Livraison",
     "is_demo": false,
     "created_by": null,
-    "created_at": "2026-12-13T14:32:27.338Z",
-    "updated_at": "2026-12-13T14:32:27.338Z"
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
   },
   {
     "id": "50000000-0000-4000-8000-000000000035",
@@ -594,8 +594,8 @@ export const PARFUMERIES_BUSINESSES: Business[] = [
     "description": "Note: 5/5 (6 avis) — Livraison",
     "is_demo": false,
     "created_by": null,
-    "created_at": "2026-12-13T14:32:27.338Z",
-    "updated_at": "2026-12-13T14:32:27.338Z"
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
   },
   {
     "id": "50000000-0000-4000-8000-000000000036",
@@ -611,8 +611,8 @@ export const PARFUMERIES_BUSINESSES: Business[] = [
     "description": "Note: 3/5 (3 avis)",
     "is_demo": false,
     "created_by": null,
-    "created_at": "2026-12-13T14:32:27.338Z",
-    "updated_at": "2026-12-13T14:32:27.338Z"
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
   },
   {
     "id": "50000000-0000-4000-8000-000000000037",
@@ -628,8 +628,8 @@ export const PARFUMERIES_BUSINESSES: Business[] = [
     "description": "",
     "is_demo": false,
     "created_by": null,
-    "created_at": "2026-12-13T14:32:27.338Z",
-    "updated_at": "2026-12-13T14:32:27.338Z"
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
   },
   {
     "id": "50000000-0000-4000-8000-000000000038",
@@ -645,8 +645,8 @@ export const PARFUMERIES_BUSINESSES: Business[] = [
     "description": "Note: 5/5 (2 avis)",
     "is_demo": false,
     "created_by": null,
-    "created_at": "2026-12-13T14:32:27.338Z",
-    "updated_at": "2026-12-13T14:32:27.338Z"
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
   },
   {
     "id": "50000000-0000-4000-8000-000000000039",
@@ -662,8 +662,8 @@ export const PARFUMERIES_BUSINESSES: Business[] = [
     "description": "Note: 5/5 (3 avis)",
     "is_demo": false,
     "created_by": null,
-    "created_at": "2026-12-13T14:32:27.338Z",
-    "updated_at": "2026-12-13T14:32:27.338Z"
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
   },
   {
     "id": "50000000-0000-4000-8000-000000000040",
@@ -679,8 +679,8 @@ export const PARFUMERIES_BUSINESSES: Business[] = [
     "description": "Note: 4/5 (4 avis) — Livraison",
     "is_demo": false,
     "created_by": null,
-    "created_at": "2026-12-13T14:32:27.338Z",
-    "updated_at": "2026-12-13T14:32:27.338Z"
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
   },
   {
     "id": "50000000-0000-4000-8000-000000000041",
@@ -696,8 +696,8 @@ export const PARFUMERIES_BUSINESSES: Business[] = [
     "description": "Note: 4.7/5 (3 avis)",
     "is_demo": false,
     "created_by": null,
-    "created_at": "2026-12-13T14:32:27.338Z",
-    "updated_at": "2026-12-13T14:32:27.338Z"
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
   },
   {
     "id": "50000000-0000-4000-8000-000000000042",
@@ -713,8 +713,8 @@ export const PARFUMERIES_BUSINESSES: Business[] = [
     "description": "Note: 5/5 (2 avis)",
     "is_demo": false,
     "created_by": null,
-    "created_at": "2026-12-13T14:32:27.338Z",
-    "updated_at": "2026-12-13T14:32:27.338Z"
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
   },
   {
     "id": "50000000-0000-4000-8000-000000000043",
@@ -730,8 +730,8 @@ export const PARFUMERIES_BUSINESSES: Business[] = [
     "description": "Note: 3.2/5 (27 avis) — Parfum generique rien a voir avec les vrais",
     "is_demo": false,
     "created_by": null,
-    "created_at": "2026-12-13T14:32:27.338Z",
-    "updated_at": "2026-12-13T14:32:27.338Z"
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
   },
   {
     "id": "50000000-0000-4000-8000-000000000044",
@@ -747,8 +747,8 @@ export const PARFUMERIES_BUSINESSES: Business[] = [
     "description": "Note: 5/5 (5 avis) — Achats en magasin",
     "is_demo": false,
     "created_by": null,
-    "created_at": "2026-12-13T14:32:27.338Z",
-    "updated_at": "2026-12-13T14:32:27.338Z"
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
   },
   {
     "id": "50000000-0000-4000-8000-000000000045",
@@ -764,8 +764,8 @@ export const PARFUMERIES_BUSINESSES: Business[] = [
     "description": "Note: 3/5 (2 avis)",
     "is_demo": false,
     "created_by": null,
-    "created_at": "2026-12-13T14:32:27.338Z",
-    "updated_at": "2026-12-13T14:32:27.338Z"
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
   },
   {
     "id": "50000000-0000-4000-8000-000000000046",
@@ -781,8 +781,8 @@ export const PARFUMERIES_BUSINESSES: Business[] = [
     "description": "Note: 3/5 (1 avis)",
     "is_demo": false,
     "created_by": null,
-    "created_at": "2026-12-13T14:32:27.338Z",
-    "updated_at": "2026-12-13T14:32:27.338Z"
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
   },
   {
     "id": "50000000-0000-4000-8000-000000000047",
@@ -798,8 +798,8 @@ export const PARFUMERIES_BUSINESSES: Business[] = [
     "description": "Note: 3.7/5 (6 avis) — Achats en magasin",
     "is_demo": false,
     "created_by": null,
-    "created_at": "2026-12-13T14:32:27.338Z",
-    "updated_at": "2026-12-13T14:32:27.338Z"
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
   },
   {
     "id": "50000000-0000-4000-8000-000000000048",
@@ -815,8 +815,8 @@ export const PARFUMERIES_BUSINESSES: Business[] = [
     "description": "Note: 4/5 (2 avis)",
     "is_demo": false,
     "created_by": null,
-    "created_at": "2026-12-13T14:32:27.338Z",
-    "updated_at": "2026-12-13T14:32:27.338Z"
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
   },
   {
     "id": "50000000-0000-4000-8000-000000000049",
@@ -832,8 +832,8 @@ export const PARFUMERIES_BUSINESSES: Business[] = [
     "description": "Note: 1.7/5 (14 avis)",
     "is_demo": false,
     "created_by": null,
-    "created_at": "2026-12-13T14:32:27.338Z",
-    "updated_at": "2026-12-13T14:32:27.338Z"
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
   },
   {
     "id": "50000000-0000-4000-8000-000000000050",
@@ -849,8 +849,8 @@ export const PARFUMERIES_BUSINESSES: Business[] = [
     "description": "Note: 5/5 (4 avis)",
     "is_demo": false,
     "created_by": null,
-    "created_at": "2026-12-13T14:32:27.338Z",
-    "updated_at": "2026-12-13T14:32:27.338Z"
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
   },
   {
     "id": "50000000-0000-4000-8000-000000000051",
@@ -866,8 +866,8 @@ export const PARFUMERIES_BUSINESSES: Business[] = [
     "description": "Livraison",
     "is_demo": false,
     "created_by": null,
-    "created_at": "2026-12-13T14:32:27.338Z",
-    "updated_at": "2026-12-13T14:32:27.338Z"
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
   },
   {
     "id": "50000000-0000-4000-8000-000000000052",
@@ -883,8 +883,8 @@ export const PARFUMERIES_BUSINESSES: Business[] = [
     "description": "Note: 5/5 (5 avis) — Livraison",
     "is_demo": false,
     "created_by": null,
-    "created_at": "2026-12-13T14:32:27.338Z",
-    "updated_at": "2026-12-13T14:32:27.338Z"
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
   },
   {
     "id": "50000000-0000-4000-8000-000000000053",
@@ -900,8 +900,8 @@ export const PARFUMERIES_BUSINESSES: Business[] = [
     "description": "Note: 3.7/5 (3 avis)",
     "is_demo": false,
     "created_by": null,
-    "created_at": "2026-12-13T14:32:27.338Z",
-    "updated_at": "2026-12-13T14:32:27.338Z"
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
   },
   {
     "id": "50000000-0000-4000-8000-000000000054",
@@ -917,8 +917,8 @@ export const PARFUMERIES_BUSINESSES: Business[] = [
     "description": "",
     "is_demo": false,
     "created_by": null,
-    "created_at": "2026-12-13T14:32:27.338Z",
-    "updated_at": "2026-12-13T14:32:27.338Z"
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
   },
   {
     "id": "50000000-0000-4000-8000-000000000055",
@@ -934,8 +934,8 @@ export const PARFUMERIES_BUSINESSES: Business[] = [
     "description": "",
     "is_demo": false,
     "created_by": null,
-    "created_at": "2026-12-13T14:32:27.338Z",
-    "updated_at": "2026-12-13T14:32:27.338Z"
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
   },
   {
     "id": "50000000-0000-4000-8000-000000000056",
@@ -951,8 +951,8 @@ export const PARFUMERIES_BUSINESSES: Business[] = [
     "description": "",
     "is_demo": false,
     "created_by": null,
-    "created_at": "2026-12-13T14:32:27.338Z",
-    "updated_at": "2026-12-13T14:32:27.338Z"
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
   },
   {
     "id": "50000000-0000-4000-8000-000000000057",
@@ -968,8 +968,8 @@ export const PARFUMERIES_BUSINESSES: Business[] = [
     "description": "Note: 5/5 (1 avis)",
     "is_demo": false,
     "created_by": null,
-    "created_at": "2026-12-13T14:32:27.338Z",
-    "updated_at": "2026-12-13T14:32:27.338Z"
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
   },
   {
     "id": "50000000-0000-4000-8000-000000000058",
@@ -985,8 +985,8 @@ export const PARFUMERIES_BUSINESSES: Business[] = [
     "description": "Note: 3/5 (1 avis)",
     "is_demo": false,
     "created_by": null,
-    "created_at": "2026-12-13T14:32:27.338Z",
-    "updated_at": "2026-12-13T14:32:27.338Z"
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
   },
   {
     "id": "50000000-0000-4000-8000-000000000059",
@@ -1002,8 +1002,8 @@ export const PARFUMERIES_BUSINESSES: Business[] = [
     "description": "",
     "is_demo": false,
     "created_by": null,
-    "created_at": "2026-12-13T14:32:27.338Z",
-    "updated_at": "2026-12-13T14:32:27.338Z"
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
   },
   {
     "id": "50000000-0000-4000-8000-000000000060",
@@ -1019,8 +1019,8 @@ export const PARFUMERIES_BUSINESSES: Business[] = [
     "description": "Note: 2/5 (1 avis)",
     "is_demo": false,
     "created_by": null,
-    "created_at": "2026-12-13T14:32:27.338Z",
-    "updated_at": "2026-12-13T14:32:27.338Z"
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
   },
   {
     "id": "50000000-0000-4000-8000-000000000061",
@@ -1036,8 +1036,8 @@ export const PARFUMERIES_BUSINESSES: Business[] = [
     "description": "Note: 5/5 (3 avis)",
     "is_demo": false,
     "created_by": null,
-    "created_at": "2026-12-13T14:32:27.338Z",
-    "updated_at": "2026-12-13T14:32:27.338Z"
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
   },
   {
     "id": "50000000-0000-4000-8000-000000000062",
@@ -1053,8 +1053,8 @@ export const PARFUMERIES_BUSINESSES: Business[] = [
     "description": "Note: 3.7/5 (93 avis) — Meilleur service , produits authentique a 1000 %",
     "is_demo": false,
     "created_by": null,
-    "created_at": "2026-12-13T14:32:27.338Z",
-    "updated_at": "2026-12-13T14:32:27.338Z"
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
   },
   {
     "id": "50000000-0000-4000-8000-000000000063",
@@ -1070,8 +1070,8 @@ export const PARFUMERIES_BUSINESSES: Business[] = [
     "description": "Note: 5/5 (1 avis)",
     "is_demo": false,
     "created_by": null,
-    "created_at": "2026-12-13T14:32:27.338Z",
-    "updated_at": "2026-12-13T14:32:27.338Z"
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
   },
   {
     "id": "50000000-0000-4000-8000-000000000064",
@@ -1087,8 +1087,8 @@ export const PARFUMERIES_BUSINESSES: Business[] = [
     "description": "",
     "is_demo": false,
     "created_by": null,
-    "created_at": "2026-12-13T14:32:27.338Z",
-    "updated_at": "2026-12-13T14:32:27.338Z"
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
   },
   {
     "id": "50000000-0000-4000-8000-000000000065",
@@ -1104,8 +1104,8 @@ export const PARFUMERIES_BUSINESSES: Business[] = [
     "description": "Note: 1.5/5 (4 avis) — Retrait en magasin",
     "is_demo": false,
     "created_by": null,
-    "created_at": "2026-12-13T14:32:27.338Z",
-    "updated_at": "2026-12-13T14:32:27.338Z"
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
   },
   {
     "id": "50000000-0000-4000-8000-000000000066",
@@ -1121,8 +1121,8 @@ export const PARFUMERIES_BUSINESSES: Business[] = [
     "description": "",
     "is_demo": false,
     "created_by": null,
-    "created_at": "2026-12-13T14:32:27.338Z",
-    "updated_at": "2026-12-13T14:32:27.338Z"
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
   },
   {
     "id": "50000000-0000-4000-8000-000000000067",
@@ -1138,8 +1138,8 @@ export const PARFUMERIES_BUSINESSES: Business[] = [
     "description": "Note: 5/5 (1 avis) — Livraison",
     "is_demo": false,
     "created_by": null,
-    "created_at": "2026-12-13T14:32:27.338Z",
-    "updated_at": "2026-12-13T14:32:27.338Z"
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
   },
   {
     "id": "50000000-0000-4000-8000-000000000068",
@@ -1155,8 +1155,8 @@ export const PARFUMERIES_BUSINESSES: Business[] = [
     "description": "",
     "is_demo": false,
     "created_by": null,
-    "created_at": "2026-12-13T14:32:27.338Z",
-    "updated_at": "2026-12-13T14:32:27.338Z"
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
   },
   {
     "id": "50000000-0000-4000-8000-000000000069",
@@ -1172,8 +1172,8 @@ export const PARFUMERIES_BUSINESSES: Business[] = [
     "description": "",
     "is_demo": false,
     "created_by": null,
-    "created_at": "2026-12-13T14:32:27.338Z",
-    "updated_at": "2026-12-13T14:32:27.338Z"
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
   },
   {
     "id": "50000000-0000-4000-8000-000000000070",
@@ -1189,8 +1189,8 @@ export const PARFUMERIES_BUSINESSES: Business[] = [
     "description": "",
     "is_demo": false,
     "created_by": null,
-    "created_at": "2026-12-13T14:32:27.338Z",
-    "updated_at": "2026-12-13T14:32:27.338Z"
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
   },
   {
     "id": "50000000-0000-4000-8000-000000000071",
@@ -1206,8 +1206,8 @@ export const PARFUMERIES_BUSINESSES: Business[] = [
     "description": "",
     "is_demo": false,
     "created_by": null,
-    "created_at": "2026-12-13T14:32:27.338Z",
-    "updated_at": "2026-12-13T14:32:27.338Z"
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
   },
   {
     "id": "50000000-0000-4000-8000-000000000072",
@@ -1223,8 +1223,8 @@ export const PARFUMERIES_BUSINESSES: Business[] = [
     "description": "",
     "is_demo": false,
     "created_by": null,
-    "created_at": "2026-12-13T14:32:27.338Z",
-    "updated_at": "2026-12-13T14:32:27.338Z"
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
   },
   {
     "id": "50000000-0000-4000-8000-000000000073",
@@ -1240,8 +1240,8 @@ export const PARFUMERIES_BUSINESSES: Business[] = [
     "description": "Note: 5/5 (1 avis)",
     "is_demo": false,
     "created_by": null,
-    "created_at": "2026-12-13T14:32:27.338Z",
-    "updated_at": "2026-12-13T14:32:27.338Z"
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
   },
   {
     "id": "50000000-0000-4000-8000-000000000074",
@@ -1257,8 +1257,8 @@ export const PARFUMERIES_BUSINESSES: Business[] = [
     "description": "Note: 1.5/5 (2 avis)",
     "is_demo": false,
     "created_by": null,
-    "created_at": "2026-12-13T14:32:27.338Z",
-    "updated_at": "2026-12-13T14:32:27.338Z"
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
   },
   {
     "id": "50000000-0000-4000-8000-000000000075",
@@ -1274,8 +1274,8 @@ export const PARFUMERIES_BUSINESSES: Business[] = [
     "description": "Livraison",
     "is_demo": false,
     "created_by": null,
-    "created_at": "2026-12-13T14:32:27.338Z",
-    "updated_at": "2026-12-13T14:32:27.338Z"
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
   },
   {
     "id": "50000000-0000-4000-8000-000000000076",
@@ -1291,8 +1291,8 @@ export const PARFUMERIES_BUSINESSES: Business[] = [
     "description": "",
     "is_demo": false,
     "created_by": null,
-    "created_at": "2026-12-13T14:32:27.338Z",
-    "updated_at": "2026-12-13T14:32:27.338Z"
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
   },
   {
     "id": "50000000-0000-4000-8000-000000000077",
@@ -1308,8 +1308,8 @@ export const PARFUMERIES_BUSINESSES: Business[] = [
     "description": "Note: 5/5 (1 avis)",
     "is_demo": false,
     "created_by": null,
-    "created_at": "2026-12-13T14:32:27.338Z",
-    "updated_at": "2026-12-13T14:32:27.338Z"
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
   },
   {
     "id": "50000000-0000-4000-8000-000000000078",
@@ -1325,8 +1325,8 @@ export const PARFUMERIES_BUSINESSES: Business[] = [
     "description": "Note: 5/5 (2 avis)",
     "is_demo": false,
     "created_by": null,
-    "created_at": "2026-12-13T14:32:27.338Z",
-    "updated_at": "2026-12-13T14:32:27.338Z"
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
   },
   {
     "id": "50000000-0000-4000-8000-000000000079",
@@ -1342,8 +1342,8 @@ export const PARFUMERIES_BUSINESSES: Business[] = [
     "description": "Note: 4.8/5 (31 avis) — Une excellente expérience chez Parfum Blanca Beauté.",
     "is_demo": false,
     "created_by": null,
-    "created_at": "2026-12-13T14:32:27.338Z",
-    "updated_at": "2026-12-13T14:32:27.338Z"
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
   },
   {
     "id": "50000000-0000-4000-8000-000000000080",
@@ -1359,8 +1359,8 @@ export const PARFUMERIES_BUSINESSES: Business[] = [
     "description": "Note: 5/5 (2 avis)",
     "is_demo": false,
     "created_by": null,
-    "created_at": "2026-12-13T14:32:27.338Z",
-    "updated_at": "2026-12-13T14:32:27.338Z"
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
   },
   {
     "id": "50000000-0000-4000-8000-000000000081",
@@ -1376,8 +1376,8 @@ export const PARFUMERIES_BUSINESSES: Business[] = [
     "description": "Note: 4.8/5 (683 avis) — Parfum de très bonne qualité, excellent service.",
     "is_demo": false,
     "created_by": null,
-    "created_at": "2026-12-13T14:32:27.338Z",
-    "updated_at": "2026-12-13T14:32:27.338Z"
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
   },
   {
     "id": "50000000-0000-4000-8000-000000000082",
@@ -1393,8 +1393,8 @@ export const PARFUMERIES_BUSINESSES: Business[] = [
     "description": "Note: 4.1/5 (60 avis) — La meilleure",
     "is_demo": false,
     "created_by": null,
-    "created_at": "2026-12-13T14:32:27.338Z",
-    "updated_at": "2026-12-13T14:32:27.338Z"
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
   },
   {
     "id": "50000000-0000-4000-8000-000000000083",
@@ -1407,11 +1407,11 @@ export const PARFUMERIES_BUSINESSES: Business[] = [
     "phone": "06 17 29 25 25",
     "contact_person": "",
     "category": "Parfumerie",
-    "description": "Note: 4.8/5 (1141 avis) — Meilleure",
+    "description": "Note: 4.8/5 (1 141 avis) — Meilleure",
     "is_demo": false,
     "created_by": null,
-    "created_at": "2026-12-13T14:32:27.338Z",
-    "updated_at": "2026-12-13T14:32:27.338Z"
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
   },
   {
     "id": "50000000-0000-4000-8000-000000000084",
@@ -1427,8 +1427,8 @@ export const PARFUMERIES_BUSINESSES: Business[] = [
     "description": "Note: 4.5/5 (15 avis) — Achats en magasin",
     "is_demo": false,
     "created_by": null,
-    "created_at": "2026-12-13T14:32:27.338Z",
-    "updated_at": "2026-12-13T14:32:27.338Z"
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
   },
   {
     "id": "50000000-0000-4000-8000-000000000085",
@@ -1444,8 +1444,8 @@ export const PARFUMERIES_BUSINESSES: Business[] = [
     "description": "Note: 4/5 (1 avis)",
     "is_demo": false,
     "created_by": null,
-    "created_at": "2026-12-13T14:32:27.338Z",
-    "updated_at": "2026-12-13T14:32:27.338Z"
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
   },
   {
     "id": "50000000-0000-4000-8000-000000000086",
@@ -1461,8 +1461,8 @@ export const PARFUMERIES_BUSINESSES: Business[] = [
     "description": "Note: 5/5 (4 avis)",
     "is_demo": false,
     "created_by": null,
-    "created_at": "2026-12-13T14:32:27.338Z",
-    "updated_at": "2026-12-13T14:32:27.338Z"
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
   },
   {
     "id": "50000000-0000-4000-8000-000000000087",
@@ -1478,8 +1478,8 @@ export const PARFUMERIES_BUSINESSES: Business[] = [
     "description": "Note: 5/5 (205 avis) — Tres bon parfum, bon rapport qualité prix, je recommande vivement",
     "is_demo": false,
     "created_by": null,
-    "created_at": "2026-12-13T14:32:27.338Z",
-    "updated_at": "2026-12-13T14:32:27.338Z"
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
   },
   {
     "id": "50000000-0000-4000-8000-000000000088",
@@ -1495,8 +1495,8 @@ export const PARFUMERIES_BUSINESSES: Business[] = [
     "description": "Note: 4.8/5 (48 avis) — Des produits de qualité et service professionnel, je recommande vivement 👍🥰",
     "is_demo": false,
     "created_by": null,
-    "created_at": "2026-12-13T14:32:27.338Z",
-    "updated_at": "2026-12-13T14:32:27.338Z"
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
   },
   {
     "id": "50000000-0000-4000-8000-000000000089",
@@ -1512,8 +1512,8 @@ export const PARFUMERIES_BUSINESSES: Business[] = [
     "description": "Note: 5/5 (4 avis)",
     "is_demo": false,
     "created_by": null,
-    "created_at": "2026-12-13T14:32:27.338Z",
-    "updated_at": "2026-12-13T14:32:27.338Z"
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
   },
   {
     "id": "50000000-0000-4000-8000-000000000090",
@@ -1529,8 +1529,8 @@ export const PARFUMERIES_BUSINESSES: Business[] = [
     "description": "Note: 5/5 (39 avis) — Très bon service produits de bonne qualités et accueil chaleureux",
     "is_demo": false,
     "created_by": null,
-    "created_at": "2026-12-13T14:32:27.338Z",
-    "updated_at": "2026-12-13T14:32:27.338Z"
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
   },
   {
     "id": "50000000-0000-4000-8000-000000000091",
@@ -1546,8 +1546,8 @@ export const PARFUMERIES_BUSINESSES: Business[] = [
     "description": "Note: 4.9/5 (160 avis) — ... bon service et parfum authentique merci beaucoup riha",
     "is_demo": false,
     "created_by": null,
-    "created_at": "2026-12-13T14:32:27.338Z",
-    "updated_at": "2026-12-13T14:32:27.338Z"
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
   },
   {
     "id": "50000000-0000-4000-8000-000000000092",
@@ -1563,8 +1563,8 @@ export const PARFUMERIES_BUSINESSES: Business[] = [
     "description": "Note: 4.5/5 (2 avis) — Très satisfaite de cette",
     "is_demo": false,
     "created_by": null,
-    "created_at": "2026-12-13T14:32:27.338Z",
-    "updated_at": "2026-12-13T14:32:27.338Z"
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
   },
   {
     "id": "50000000-0000-4000-8000-000000000093",
@@ -1580,8 +1580,8 @@ export const PARFUMERIES_BUSINESSES: Business[] = [
     "description": "Note: 5/5 (29 avis) — Très bon service et produits du bon qualité et à la hauteur !",
     "is_demo": false,
     "created_by": null,
-    "created_at": "2026-12-13T14:32:27.338Z",
-    "updated_at": "2026-12-13T14:32:27.338Z"
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
   },
   {
     "id": "50000000-0000-4000-8000-000000000094",
@@ -1597,8 +1597,8 @@ export const PARFUMERIES_BUSINESSES: Business[] = [
     "description": "",
     "is_demo": false,
     "created_by": null,
-    "created_at": "2026-12-13T14:32:27.338Z",
-    "updated_at": "2026-12-13T14:32:27.338Z"
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
   },
   {
     "id": "50000000-0000-4000-8000-000000000095",
@@ -1614,8 +1614,8 @@ export const PARFUMERIES_BUSINESSES: Business[] = [
     "description": "Note: 4.8/5 (5 avis) — Livraison",
     "is_demo": false,
     "created_by": null,
-    "created_at": "2026-12-13T14:32:27.338Z",
-    "updated_at": "2026-12-13T14:32:27.338Z"
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
   },
   {
     "id": "50000000-0000-4000-8000-000000000096",
@@ -1631,8 +1631,8 @@ export const PARFUMERIES_BUSINESSES: Business[] = [
     "description": "Note: 5/5 (2 avis) — Achats en magasin",
     "is_demo": false,
     "created_by": null,
-    "created_at": "2026-12-13T14:32:27.338Z",
-    "updated_at": "2026-12-13T14:32:27.338Z"
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
   },
   {
     "id": "50000000-0000-4000-8000-000000000097",
@@ -1648,8 +1648,8 @@ export const PARFUMERIES_BUSINESSES: Business[] = [
     "description": "Note: 5/5 (18 avis) — Achats en magasin",
     "is_demo": false,
     "created_by": null,
-    "created_at": "2026-12-13T14:32:27.338Z",
-    "updated_at": "2026-12-13T14:32:27.338Z"
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
   },
   {
     "id": "50000000-0000-4000-8000-000000000098",
@@ -1665,8 +1665,8 @@ export const PARFUMERIES_BUSINESSES: Business[] = [
     "description": "Note: 5/5 (4 avis)",
     "is_demo": false,
     "created_by": null,
-    "created_at": "2026-12-13T14:32:27.338Z",
-    "updated_at": "2026-12-13T14:32:27.338Z"
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
   },
   {
     "id": "50000000-0000-4000-8000-000000000099",
@@ -1682,8 +1682,8 @@ export const PARFUMERIES_BUSINESSES: Business[] = [
     "description": "Note: 5/5 (1 avis) — Livraison",
     "is_demo": false,
     "created_by": null,
-    "created_at": "2026-12-13T14:32:27.338Z",
-    "updated_at": "2026-12-13T14:32:27.338Z"
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
   },
   {
     "id": "50000000-0000-4000-8000-000000000100",
@@ -1699,8 +1699,8 @@ export const PARFUMERIES_BUSINESSES: Business[] = [
     "description": "Note: 4.8/5 (304 avis) — Magasin assez sympa, disposant de la majorité des marques de cosmétiques.",
     "is_demo": false,
     "created_by": null,
-    "created_at": "2026-12-13T14:32:27.338Z",
-    "updated_at": "2026-12-13T14:32:27.338Z"
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
   },
   {
     "id": "50000000-0000-4000-8000-000000000101",
@@ -1716,8 +1716,8 @@ export const PARFUMERIES_BUSINESSES: Business[] = [
     "description": "Note: 4.7/5 (66 avis) — Meilleur",
     "is_demo": false,
     "created_by": null,
-    "created_at": "2026-12-13T14:32:27.338Z",
-    "updated_at": "2026-12-13T14:32:27.338Z"
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
   },
   {
     "id": "50000000-0000-4000-8000-000000000102",
@@ -1733,8 +1733,8 @@ export const PARFUMERIES_BUSINESSES: Business[] = [
     "description": "",
     "is_demo": false,
     "created_by": null,
-    "created_at": "2026-12-13T14:32:27.338Z",
-    "updated_at": "2026-12-13T14:32:27.338Z"
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
   },
   {
     "id": "50000000-0000-4000-8000-000000000103",
@@ -1750,8 +1750,8 @@ export const PARFUMERIES_BUSINESSES: Business[] = [
     "description": "Note: 5/5 (5 avis)",
     "is_demo": false,
     "created_by": null,
-    "created_at": "2026-12-13T14:32:27.338Z",
-    "updated_at": "2026-12-13T14:32:27.338Z"
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
   },
   {
     "id": "50000000-0000-4000-8000-000000000104",
@@ -1767,8 +1767,8 @@ export const PARFUMERIES_BUSINESSES: Business[] = [
     "description": "Note: 5/5 (123 avis) — Parfum 100% authentique avec emballage original, le service est top!",
     "is_demo": false,
     "created_by": null,
-    "created_at": "2026-12-13T14:32:27.338Z",
-    "updated_at": "2026-12-13T14:32:27.338Z"
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
   },
   {
     "id": "50000000-0000-4000-8000-000000000105",
@@ -1784,8 +1784,8 @@ export const PARFUMERIES_BUSINESSES: Business[] = [
     "description": "Note: 4.6/5 (60 avis) — Très très bonne qualité parfum tiens beaucoup",
     "is_demo": false,
     "created_by": null,
-    "created_at": "2026-12-13T14:32:27.338Z",
-    "updated_at": "2026-12-13T14:32:27.338Z"
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
   },
   {
     "id": "50000000-0000-4000-8000-000000000106",
@@ -1801,8 +1801,8 @@ export const PARFUMERIES_BUSINESSES: Business[] = [
     "description": "Note: 4.7/5 (6 avis)",
     "is_demo": false,
     "created_by": null,
-    "created_at": "2026-12-13T14:32:27.338Z",
-    "updated_at": "2026-12-13T14:32:27.338Z"
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
   },
   {
     "id": "50000000-0000-4000-8000-000000000107",
@@ -1818,8 +1818,8 @@ export const PARFUMERIES_BUSINESSES: Business[] = [
     "description": "Note: 5/5 (10 avis) — Trés Belle",
     "is_demo": false,
     "created_by": null,
-    "created_at": "2026-12-13T14:32:27.338Z",
-    "updated_at": "2026-12-13T14:32:27.338Z"
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
   },
   {
     "id": "50000000-0000-4000-8000-000000000108",
@@ -1835,8 +1835,8 @@ export const PARFUMERIES_BUSINESSES: Business[] = [
     "description": "Note: 4.9/5 (16 avis)",
     "is_demo": false,
     "created_by": null,
-    "created_at": "2026-12-13T14:32:27.338Z",
-    "updated_at": "2026-12-13T14:32:27.338Z"
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
   },
   {
     "id": "50000000-0000-4000-8000-000000000109",
@@ -1852,8 +1852,8 @@ export const PARFUMERIES_BUSINESSES: Business[] = [
     "description": "Note: 4.9/5 (105 avis) — Meilleure",
     "is_demo": false,
     "created_by": null,
-    "created_at": "2026-12-13T14:32:27.338Z",
-    "updated_at": "2026-12-13T14:32:27.338Z"
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
   },
   {
     "id": "50000000-0000-4000-8000-000000000110",
@@ -1869,8 +1869,8 @@ export const PARFUMERIES_BUSINESSES: Business[] = [
     "description": "Note: 4/5 (3 avis)",
     "is_demo": false,
     "created_by": null,
-    "created_at": "2026-12-13T14:32:27.338Z",
-    "updated_at": "2026-12-13T14:32:27.338Z"
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
   },
   {
     "id": "50000000-0000-4000-8000-000000000111",
@@ -1886,8 +1886,8 @@ export const PARFUMERIES_BUSINESSES: Business[] = [
     "description": "Note: 4.8/5 (113 avis) — Parfums et produit cosmétiques avec rapport prix/qualité.",
     "is_demo": false,
     "created_by": null,
-    "created_at": "2026-12-13T14:32:27.338Z",
-    "updated_at": "2026-12-13T14:32:27.338Z"
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
   },
   {
     "id": "50000000-0000-4000-8000-000000000112",
@@ -1903,8 +1903,8 @@ export const PARFUMERIES_BUSINESSES: Business[] = [
     "description": "Note: 5/5 (1 avis)",
     "is_demo": false,
     "created_by": null,
-    "created_at": "2026-12-13T14:32:27.338Z",
-    "updated_at": "2026-12-13T14:32:27.338Z"
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
   },
   {
     "id": "50000000-0000-4000-8000-000000000113",
@@ -1920,8 +1920,8 @@ export const PARFUMERIES_BUSINESSES: Business[] = [
     "description": "Note: 5/5 (2 avis) — Achats en magasin",
     "is_demo": false,
     "created_by": null,
-    "created_at": "2026-12-13T14:32:27.338Z",
-    "updated_at": "2026-12-13T14:32:27.338Z"
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
   },
   {
     "id": "50000000-0000-4000-8000-000000000114",
@@ -1937,8 +1937,8 @@ export const PARFUMERIES_BUSINESSES: Business[] = [
     "description": "Note: 4.6/5 (51 avis) — Achats en magasin",
     "is_demo": false,
     "created_by": null,
-    "created_at": "2026-12-13T14:32:27.338Z",
-    "updated_at": "2026-12-13T14:32:27.338Z"
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
   },
   {
     "id": "50000000-0000-4000-8000-000000000115",
@@ -1954,8 +1954,8 @@ export const PARFUMERIES_BUSINESSES: Business[] = [
     "description": "Note: 4.6/5 (16 avis)",
     "is_demo": false,
     "created_by": null,
-    "created_at": "2026-12-13T14:32:27.338Z",
-    "updated_at": "2026-12-13T14:32:27.338Z"
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
   },
   {
     "id": "50000000-0000-4000-8000-000000000116",
@@ -1971,8 +1971,8 @@ export const PARFUMERIES_BUSINESSES: Business[] = [
     "description": "Note: 4.3/5 (6 avis)",
     "is_demo": false,
     "created_by": null,
-    "created_at": "2026-12-13T14:32:27.338Z",
-    "updated_at": "2026-12-13T14:32:27.338Z"
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
   },
   {
     "id": "50000000-0000-4000-8000-000000000117",
@@ -1988,8 +1988,8 @@ export const PARFUMERIES_BUSINESSES: Business[] = [
     "description": "Note: 4.8/5 (86 avis) — Produits authentique et service pro.",
     "is_demo": false,
     "created_by": null,
-    "created_at": "2026-12-13T14:32:27.338Z",
-    "updated_at": "2026-12-13T14:32:27.338Z"
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
   },
   {
     "id": "50000000-0000-4000-8000-000000000118",
@@ -2005,8 +2005,8 @@ export const PARFUMERIES_BUSINESSES: Business[] = [
     "description": "Note: 4.2/5 (10 avis) — Livraison",
     "is_demo": false,
     "created_by": null,
-    "created_at": "2026-12-13T14:32:27.338Z",
-    "updated_at": "2026-12-13T14:32:27.338Z"
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
   },
   {
     "id": "50000000-0000-4000-8000-000000000119",
@@ -2022,8 +2022,8 @@ export const PARFUMERIES_BUSINESSES: Business[] = [
     "description": "Note: 4.6/5 (20 avis)",
     "is_demo": false,
     "created_by": null,
-    "created_at": "2026-12-13T14:32:27.338Z",
-    "updated_at": "2026-12-13T14:32:27.338Z"
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
   },
   {
     "id": "50000000-0000-4000-8000-000000000120",
@@ -2039,7 +2039,1690 @@ export const PARFUMERIES_BUSINESSES: Business[] = [
     "description": "Note: 5/5 (2 avis)",
     "is_demo": false,
     "created_by": null,
-    "created_at": "2026-12-13T14:32:27.338Z",
-    "updated_at": "2026-12-13T14:32:27.338Z"
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
+  },
+  {
+    "id": "50000000-0000-4000-8000-000000000121",
+    "name": "Alhmad’s parfums",
+    "latitude": 29.6959591,
+    "longitude": -9.7315767,
+    "address": "Place Mechouar, Kissariat Al baraka",
+    "city": "Agadir",
+    "country": "Morocco",
+    "phone": "06 36 62 08 28",
+    "contact_person": "",
+    "category": "Parfumerie",
+    "description": "Note: 5/5 (6 avis)",
+    "is_demo": false,
+    "created_by": null,
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
+  },
+  {
+    "id": "50000000-0000-4000-8000-000000000122",
+    "name": "Parfumerie_anassim",
+    "latitude": 29.6937465,
+    "longitude": -9.7327395,
+    "address": "M7V8+GXW",
+    "city": "Agadir",
+    "country": "Morocco",
+    "phone": "06 07 74 65 56",
+    "contact_person": "",
+    "category": "Magasin de cosmétiques",
+    "description": "Note: 5/5 (1 avis)",
+    "is_demo": false,
+    "created_by": null,
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
+  },
+  {
+    "id": "50000000-0000-4000-8000-000000000123",
+    "name": "Parfumerie Reda-مواد التجميل رضا",
+    "latitude": 29.6935617,
+    "longitude": -9.7324208,
+    "address": "14 Avenue Driss Elharti",
+    "city": "Agadir",
+    "country": "Morocco",
+    "phone": "05 28 60 02 81",
+    "contact_person": "",
+    "category": "Magasin de produits de beauté",
+    "description": "Note: 3.6/5 (8 avis)",
+    "is_demo": false,
+    "created_by": null,
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
+  },
+  {
+    "id": "50000000-0000-4000-8000-000000000124",
+    "name": "Samyas_collection",
+    "latitude": 29.697467,
+    "longitude": -9.7305652,
+    "address": "Agadir, Morocco",
+    "city": "Agadir",
+    "country": "Morocco",
+    "phone": "06 40 00 10 06",
+    "contact_person": "",
+    "category": "Parfumerie",
+    "description": "",
+    "is_demo": false,
+    "created_by": null,
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
+  },
+  {
+    "id": "50000000-0000-4000-8000-000000000125",
+    "name": "Medina perfumes and incense عطور وبخور المدينة",
+    "latitude": 29.6986524,
+    "longitude": -9.7294082,
+    "address": "6 إدزكري, شارع سيدي عبدالرحمان",
+    "city": "Agadir",
+    "country": "Morocco",
+    "phone": "06 62 73 45 86",
+    "contact_person": "",
+    "category": "Magasin",
+    "description": "Note: 5/5 (5 avis)",
+    "is_demo": false,
+    "created_by": null,
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
+  },
+  {
+    "id": "50000000-0000-4000-8000-000000000126",
+    "name": "Andalocy Parfums",
+    "latitude": 29.6914122,
+    "longitude": -9.7357733,
+    "address": "M7R7+HMG",
+    "city": "Agadir",
+    "country": "Morocco",
+    "phone": "06 72 45 92 08",
+    "contact_person": "",
+    "category": "Parfumerie",
+    "description": "Note: 3.7/5 (3 avis)",
+    "is_demo": false,
+    "created_by": null,
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
+  },
+  {
+    "id": "50000000-0000-4000-8000-000000000127",
+    "name": "Ritaj parfumerie",
+    "latitude": 29.6973639,
+    "longitude": -9.7362072,
+    "address": "M7W7+WGV",
+    "city": "Agadir",
+    "country": "Morocco",
+    "phone": "06 34 65 95 72",
+    "contact_person": "",
+    "category": "Boutique de cadeaux",
+    "description": "",
+    "is_demo": false,
+    "created_by": null,
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
+  },
+  {
+    "id": "50000000-0000-4000-8000-000000000128",
+    "name": "parapharmacie esperance",
+    "latitude": 29.6928136,
+    "longitude": -9.7330199,
+    "address": "Avenue idriss elharti",
+    "city": "Agadir",
+    "country": "Morocco",
+    "phone": "05 28 86 59 21",
+    "contact_person": "",
+    "category": "Parapharmacie",
+    "description": "Note: 4.7/5 (13 avis)",
+    "is_demo": false,
+    "created_by": null,
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
+  },
+  {
+    "id": "50000000-0000-4000-8000-000000000129",
+    "name": "صهيب شاه للعطور *-فرع تزنيت-* Sohaib Shah Perfumes Tiznit",
+    "latitude": 29.6910003,
+    "longitude": -9.7351842,
+    "address": "رقم 182، شارع إدريس الحارثي",
+    "city": "Agadir",
+    "country": "Morocco",
+    "phone": "06 39 21 92 28",
+    "contact_person": "",
+    "category": "Parfumerie",
+    "description": "",
+    "is_demo": false,
+    "created_by": null,
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
+  },
+  {
+    "id": "50000000-0000-4000-8000-000000000130",
+    "name": "Neggafa Chahrazad",
+    "latitude": 29.6922637,
+    "longitude": -9.7344212,
+    "address": "N° 18 - 2ème étage Immeuble Al qods quartier administratif",
+    "city": "Agadir",
+    "country": "Morocco",
+    "phone": "06 48 25 85 96",
+    "contact_person": "",
+    "category": "Salon de coiffure",
+    "description": "Note: 3.2/5 (9 avis)",
+    "is_demo": false,
+    "created_by": null,
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
+  },
+  {
+    "id": "50000000-0000-4000-8000-000000000131",
+    "name": "My perfume",
+    "latitude": 31.8008346,
+    "longitude": -7.1513478,
+    "address": "Agadir, Morocco",
+    "city": "Agadir",
+    "country": "Morocco",
+    "phone": "06 27 85 82 07",
+    "contact_person": "",
+    "category": "Parfumerie",
+    "description": "Note: 5/5 (1 avis)",
+    "is_demo": false,
+    "created_by": null,
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
+  },
+  {
+    "id": "50000000-0000-4000-8000-000000000132",
+    "name": "Maison HKM",
+    "latitude": 33.5764681,
+    "longitude": -7.6042961,
+    "address": "14 Rue Moulay Ismail",
+    "city": "Casablanca",
+    "country": "Morocco",
+    "phone": "07 08 07 06 21",
+    "contact_person": "",
+    "category": "Parfumerie",
+    "description": "Note: 4.9/5 (24 avis) — Achats en magasin",
+    "is_demo": false,
+    "created_by": null,
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
+  },
+  {
+    "id": "50000000-0000-4000-8000-000000000133",
+    "name": "Les Beaux Parfums",
+    "latitude": 33.5761505,
+    "longitude": -7.6044514,
+    "address": "elkhatib N°8, الدار البيضاء|Derb elbaladiya, درب البلدية زنقة ابن الخطيب رقم 8, Rue Ibn Khaldoun",
+    "city": "Casablanca",
+    "country": "Morocco",
+    "phone": "06 60 37 43 37",
+    "contact_person": "",
+    "category": "Parfumerie",
+    "description": "Note: 4.3/5 (14 avis) — Achats en magasin",
+    "is_demo": false,
+    "created_by": null,
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
+  },
+  {
+    "id": "50000000-0000-4000-8000-000000000134",
+    "name": "دار العطر Maison De Parfum",
+    "latitude": 33.5763521,
+    "longitude": -7.6040421,
+    "address": "Unnamed Road, Casablanca 20250",
+    "city": "Casablanca",
+    "country": "Morocco",
+    "phone": "06 61 22 97 19",
+    "contact_person": "",
+    "category": "Parfumerie",
+    "description": "Note: 5/5 (1 avis) — Livraison",
+    "is_demo": false,
+    "created_by": null,
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
+  },
+  {
+    "id": "50000000-0000-4000-8000-000000000135",
+    "name": "Abazid أبزيد",
+    "latitude": 33.5764036,
+    "longitude": -7.6040673,
+    "address": "4 Rue Moulay Abderrahmane Derb El Baladia, Quartier des Habous",
+    "city": "Casablanca",
+    "country": "Morocco",
+    "phone": "06 13 49 13 33",
+    "contact_person": "",
+    "category": "Parfumerie",
+    "description": "Note: 4.8/5 (13 avis) — Boutique intéressante avec de bon produits.",
+    "is_demo": false,
+    "created_by": null,
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
+  },
+  {
+    "id": "50000000-0000-4000-8000-000000000136",
+    "name": "عطورات الخليج،العربي",
+    "latitude": 33.5763461,
+    "longitude": -7.6038555,
+    "address": "AL baladiya, Rue Moulay Ismail",
+    "city": "Casablanca",
+    "country": "Morocco",
+    "phone": "06 73 66 97 23",
+    "contact_person": "",
+    "category": "Parfumerie",
+    "description": "Livraison",
+    "is_demo": false,
+    "created_by": null,
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
+  },
+  {
+    "id": "50000000-0000-4000-8000-000000000137",
+    "name": "Maison de l'excellence بيت التميز",
+    "latitude": 33.5765464,
+    "longitude": -7.6041494,
+    "address": "Derb sidna",
+    "city": "Casablanca",
+    "country": "Morocco",
+    "phone": "06 73 77 13 95",
+    "contact_person": "",
+    "category": "Parfumerie",
+    "description": "Note: 5/5 (1 avis)",
+    "is_demo": false,
+    "created_by": null,
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
+  },
+  {
+    "id": "50000000-0000-4000-8000-000000000138",
+    "name": "Abdo perfumes",
+    "latitude": 33.576568,
+    "longitude": -7.6036623,
+    "address": "رقم 18 - البلدية, زنقة مولاي عبد الرحمان",
+    "city": "Casablanca",
+    "country": "Morocco",
+    "phone": "06 75 15 55 84",
+    "contact_person": "",
+    "category": "Parfumerie",
+    "description": "",
+    "is_demo": false,
+    "created_by": null,
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
+  },
+  {
+    "id": "50000000-0000-4000-8000-000000000139",
+    "name": "Parfumerie Yaâkoubi",
+    "latitude": 33.578523,
+    "longitude": -7.604285,
+    "address": "47 Rue Sidi Oqba",
+    "city": "Casablanca",
+    "country": "Morocco",
+    "phone": "06 69 72 94 43",
+    "contact_person": "",
+    "category": "Parfumerie",
+    "description": "Note: 5/5 (3 avis)",
+    "is_demo": false,
+    "created_by": null,
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
+  },
+  {
+    "id": "50000000-0000-4000-8000-000000000140",
+    "name": "Parfumerie Soulaimane",
+    "latitude": 33.57918,
+    "longitude": -7.60302,
+    "address": "84, Rue Sidi Okba, 20500 Quartier: Nouvelle M?dina, Casablanca",
+    "city": "Casablanca",
+    "country": "Morocco",
+    "phone": "06 61 95 14 91",
+    "contact_person": "",
+    "category": "Parfumerie",
+    "description": "Note: 5/5 (1 avis)",
+    "is_demo": false,
+    "created_by": null,
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
+  },
+  {
+    "id": "50000000-0000-4000-8000-000000000141",
+    "name": "طيب الحرمين",
+    "latitude": 33.5764223,
+    "longitude": -7.6040286,
+    "address": "El Baladia, 5 Rue Moulay Abderrahmane Derb, Rue Moulay Abderrahmane،",
+    "city": "Casablanca",
+    "country": "Morocco",
+    "phone": "06 76 00 30 71",
+    "contact_person": "",
+    "category": "Parfumerie",
+    "description": "Note: 3.8/5 (5 avis)",
+    "is_demo": false,
+    "created_by": null,
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
+  },
+  {
+    "id": "50000000-0000-4000-8000-000000000142",
+    "name": "Adopt Parfums",
+    "latitude": 33.5859982,
+    "longitude": -7.5930321,
+    "address": "Bd Ibn Tachfine",
+    "city": "Casablanca",
+    "country": "Morocco",
+    "phone": "",
+    "contact_person": "",
+    "category": "Parfumerie",
+    "description": "Note: 4.9/5 (58 avis) — Achats en magasin",
+    "is_demo": false,
+    "created_by": null,
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
+  },
+  {
+    "id": "50000000-0000-4000-8000-000000000143",
+    "name": "Parfumerie Al Yassamine",
+    "latitude": 33.579071,
+    "longitude": -7.603207,
+    "address": "15 Rue Sidi Oqba",
+    "city": "Casablanca",
+    "country": "Morocco",
+    "phone": "05 22 45 03 00",
+    "contact_person": "",
+    "category": "Parfumerie",
+    "description": "",
+    "is_demo": false,
+    "created_by": null,
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
+  },
+  {
+    "id": "50000000-0000-4000-8000-000000000144",
+    "name": "Parfumerie Elmadina",
+    "latitude": 33.578896,
+    "longitude": -7.603508,
+    "address": "23, Rue Sidi Okba Habous, 20490 Quartier: Nouvelle M?dina, Casab",
+    "city": "Casablanca",
+    "country": "Morocco",
+    "phone": "05 22 31 55 23",
+    "contact_person": "",
+    "category": "Parfumerie",
+    "description": "",
+    "is_demo": false,
+    "created_by": null,
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
+  },
+  {
+    "id": "50000000-0000-4000-8000-000000000145",
+    "name": "Magnetic",
+    "latitude": 33.5863997,
+    "longitude": -7.6087366,
+    "address": "centre commercial ALSACE Magasin, 34 Boulevard d'Alsace",
+    "city": "Casablanca",
+    "country": "Morocco",
+    "phone": "05 22 25 17 11",
+    "contact_person": "",
+    "category": "Parfumerie",
+    "description": "Note: 4.7/5 (147 avis) — Achats en magasin",
+    "is_demo": false,
+    "created_by": null,
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
+  },
+  {
+    "id": "50000000-0000-4000-8000-000000000146",
+    "name": "Passionate parfums",
+    "latitude": 33.5785661,
+    "longitude": -7.5998206,
+    "address": "HCH2+C3F kissariat sara",
+    "city": "Casablanca",
+    "country": "Morocco",
+    "phone": "",
+    "contact_person": "",
+    "category": "Parfumerie",
+    "description": "Note: 4.5/5 (2 avis) — Livraison",
+    "is_demo": false,
+    "created_by": null,
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
+  },
+  {
+    "id": "50000000-0000-4000-8000-000000000147",
+    "name": "Sweet Parfums Casablanca",
+    "latitude": 33.5832981,
+    "longitude": -7.6150052,
+    "address": "Rdpt d'Europe",
+    "city": "Casablanca",
+    "country": "Morocco",
+    "phone": "07 76 29 90 35",
+    "contact_person": "",
+    "category": "Parfumerie",
+    "description": "Note: 1/5 (1 avis)",
+    "is_demo": false,
+    "created_by": null,
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
+  },
+  {
+    "id": "50000000-0000-4000-8000-000000000148",
+    "name": "HG PARFUM",
+    "latitude": 33.5856816,
+    "longitude": -7.6085327,
+    "address": "H9PR+7HG, Rue de Jordanie",
+    "city": "Casablanca",
+    "country": "Morocco",
+    "phone": "06 26 08 56 96",
+    "contact_person": "",
+    "category": "Parfumerie",
+    "description": "Note: 4.5/5 (25 avis) — Meilleur,",
+    "is_demo": false,
+    "created_by": null,
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
+  },
+  {
+    "id": "50000000-0000-4000-8000-000000000149",
+    "name": "ARTISAN PARFUMEUR",
+    "latitude": 33.5937786,
+    "longitude": -7.6082241,
+    "address": "H9VR+GP6, Bd Mohammed V",
+    "city": "Casablanca",
+    "country": "Morocco",
+    "phone": "",
+    "contact_person": "",
+    "category": "Parfumerie",
+    "description": "Note: 4.2/5 (22 avis) — Livraison",
+    "is_demo": false,
+    "created_by": null,
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
+  },
+  {
+    "id": "50000000-0000-4000-8000-000000000150",
+    "name": "عطور الأمراء/Parfumerie Les Princes",
+    "latitude": 33.5784991,
+    "longitude": -7.5995618,
+    "address": "Rue Ezaizafoune،",
+    "city": "Casablanca",
+    "country": "Morocco",
+    "phone": "05 22 81 53 52",
+    "contact_person": "",
+    "category": "Parfumerie",
+    "description": "Note: 3.7/5 (3 avis) — Livraison",
+    "is_demo": false,
+    "created_by": null,
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
+  },
+  {
+    "id": "50000000-0000-4000-8000-000000000151",
+    "name": "Andalocy parfums centre ville",
+    "latitude": 33.5935487,
+    "longitude": -7.6171256,
+    "address": "21-25 Rue Tata",
+    "city": "Casablanca",
+    "country": "Morocco",
+    "phone": "06 29 49 39 91",
+    "contact_person": "",
+    "category": "Parfumerie",
+    "description": "Note: 4.9/5 (119 avis) — Très bon",
+    "is_demo": false,
+    "created_by": null,
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
+  },
+  {
+    "id": "50000000-0000-4000-8000-000000000152",
+    "name": "Parfum alsas lattafa",
+    "latitude": 33.5863638,
+    "longitude": -7.6087855,
+    "address": "Boulevard d’Alsace, bd Alsace",
+    "city": "Casablanca",
+    "country": "Morocco",
+    "phone": "06 54 42 76 02",
+    "contact_person": "",
+    "category": "Parfumerie",
+    "description": "Note: 5/5 (1 avis)",
+    "is_demo": false,
+    "created_by": null,
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
+  },
+  {
+    "id": "50000000-0000-4000-8000-000000000153",
+    "name": "Parfumerie Du Prince",
+    "latitude": 33.589719,
+    "longitude": -7.6170404,
+    "address": "20 , Rue Prince Moulay Abdellah",
+    "city": "Casablanca",
+    "country": "Morocco",
+    "phone": "05 22 26 36 48",
+    "contact_person": "",
+    "category": "Parfumerie",
+    "description": "Note: 3.8/5 (28 avis) — Livraison",
+    "is_demo": false,
+    "created_by": null,
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
+  },
+  {
+    "id": "50000000-0000-4000-8000-000000000154",
+    "name": "RAZZOUKI PARFUMERIE",
+    "latitude": 33.5861387,
+    "longitude": -7.608952,
+    "address": "47 Rue de Metz",
+    "city": "Casablanca",
+    "country": "Morocco",
+    "phone": "05 29 84 88 86",
+    "contact_person": "",
+    "category": "Parfumerie",
+    "description": "Achats en magasin",
+    "is_demo": false,
+    "created_by": null,
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
+  },
+  {
+    "id": "50000000-0000-4000-8000-000000000155",
+    "name": "Parfumerie secret des fleurs",
+    "latitude": 33.5926852,
+    "longitude": -7.6168079,
+    "address": "Rue du Prince Moulay Abdellah",
+    "city": "Casablanca",
+    "country": "Morocco",
+    "phone": "",
+    "contact_person": "",
+    "category": "Parfumerie",
+    "description": "Note: 5/5 (2 avis)",
+    "is_demo": false,
+    "created_by": null,
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
+  },
+  {
+    "id": "50000000-0000-4000-8000-000000000156",
+    "name": "Parfumerie Les Roches",
+    "latitude": 33.588482,
+    "longitude": -7.609854,
+    "address": "Rue de Metz - Derb Omar, 88 RUE 8، 123",
+    "city": "Casablanca",
+    "country": "Morocco",
+    "phone": "05 22 31 90 99",
+    "contact_person": "",
+    "category": "Parfumerie",
+    "description": "Note: 5/5 (2 avis) — Livraison",
+    "is_demo": false,
+    "created_by": null,
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
+  },
+  {
+    "id": "50000000-0000-4000-8000-000000000157",
+    "name": "Anass parfums",
+    "latitude": 33.5951029,
+    "longitude": -7.615097,
+    "address": "Bd Mohammed 5",
+    "city": "Casablanca",
+    "country": "Morocco",
+    "phone": "06 93 36 93 43",
+    "contact_person": "",
+    "category": "Parfumerie",
+    "description": "",
+    "is_demo": false,
+    "created_by": null,
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
+  },
+  {
+    "id": "50000000-0000-4000-8000-000000000158",
+    "name": "Gold parfumerie",
+    "latitude": 33.5878349,
+    "longitude": -7.6084332,
+    "address": "Bd Strasbourg, Résidence 15 Ramadan Numéro 210 212",
+    "city": "Casablanca",
+    "country": "Morocco",
+    "phone": "05 22 30 85 32",
+    "contact_person": "",
+    "category": "Parfumerie",
+    "description": "Note: 4.5/5 (4 avis)",
+    "is_demo": false,
+    "created_by": null,
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
+  },
+  {
+    "id": "50000000-0000-4000-8000-000000000159",
+    "name": "L'Artisan Parfumeur",
+    "latitude": 33.5921851,
+    "longitude": -7.616319,
+    "address": "80 Rue Prince Moulay Abdellah Quartier Bouskoura, Casablanca",
+    "city": "Casablanca",
+    "country": "Morocco",
+    "phone": "05 22 47 09 57",
+    "contact_person": "",
+    "category": "Magasin de cosmétiques",
+    "description": "Note: 3.5/5 (33 avis) — Livraison",
+    "is_demo": false,
+    "created_by": null,
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
+  },
+  {
+    "id": "50000000-0000-4000-8000-000000000160",
+    "name": "Parfumerie Ayman",
+    "latitude": 33.582533,
+    "longitude": -7.615033,
+    "address": "Av 2 Mars, Imm. Zniber, Sale",
+    "city": "Casablanca",
+    "country": "Morocco",
+    "phone": "05 37 78 19 23",
+    "contact_person": "",
+    "category": "Parfumerie",
+    "description": "Note: 5/5 (2 avis)",
+    "is_demo": false,
+    "created_by": null,
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
+  },
+  {
+    "id": "50000000-0000-4000-8000-000000000161",
+    "name": "Parfums Ziad",
+    "latitude": 33.5947191,
+    "longitude": -7.6201908,
+    "address": "H9VH+VWM, Bd Moulay Hassan I",
+    "city": "Casablanca",
+    "country": "Morocco",
+    "phone": "06 00 63 59 59",
+    "contact_person": "",
+    "category": "Parfumerie",
+    "description": "Note: 4.3/5 (60 avis) — je suis sure que vous serez",
+    "is_demo": false,
+    "created_by": null,
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
+  },
+  {
+    "id": "50000000-0000-4000-8000-000000000162",
+    "name": "Les parfums de alaoui",
+    "latitude": 33.581747,
+    "longitude": -7.5931176,
+    "address": "n\"2, Route oulad ziane cité chauny",
+    "city": "Casablanca",
+    "country": "Morocco",
+    "phone": "06 67 14 49 80",
+    "contact_person": "",
+    "category": "Parfumerie",
+    "description": "",
+    "is_demo": false,
+    "created_by": null,
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
+  },
+  {
+    "id": "50000000-0000-4000-8000-000000000163",
+    "name": "Parfums ZIAD",
+    "latitude": 33.5874231,
+    "longitude": -7.6184095,
+    "address": "Rue Mostafa El Maani",
+    "city": "Casablanca",
+    "country": "Morocco",
+    "phone": "06 30 46 58 02",
+    "contact_person": "",
+    "category": "Parfumerie",
+    "description": "Note: 4.5/5 (20 avis)",
+    "is_demo": false,
+    "created_by": null,
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
+  },
+  {
+    "id": "50000000-0000-4000-8000-000000000164",
+    "name": "El Mahir Parfums",
+    "latitude": 33.5888323,
+    "longitude": -7.6091992,
+    "address": "Rue Strasbourg, Place la victoire",
+    "city": "Casablanca",
+    "country": "Morocco",
+    "phone": "06 70 41 06 36",
+    "contact_person": "",
+    "category": "Parfumerie",
+    "description": "Note: 2/5 (4 avis)",
+    "is_demo": false,
+    "created_by": null,
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
+  },
+  {
+    "id": "50000000-0000-4000-8000-000000000165",
+    "name": "Parfumerie B&M",
+    "latitude": 33.585382,
+    "longitude": -7.6128476,
+    "address": "125 Rue Hadj Omar Riffi",
+    "city": "Casablanca",
+    "country": "Morocco",
+    "phone": "06 64 42 42 56",
+    "contact_person": "",
+    "category": "Parfumerie",
+    "description": "Livraison",
+    "is_demo": false,
+    "created_by": null,
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
+  },
+  {
+    "id": "50000000-0000-4000-8000-000000000166",
+    "name": "byChoukry",
+    "latitude": 33.5883191,
+    "longitude": -7.6168783,
+    "address": "n, 211 Rue Mostafa El Maani",
+    "city": "Casablanca",
+    "country": "Morocco",
+    "phone": "06 80 21 74 95",
+    "contact_person": "",
+    "category": "Parfumerie",
+    "description": "Note: 4.5/5 (17 avis) — Ahssaan",
+    "is_demo": false,
+    "created_by": null,
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
+  },
+  {
+    "id": "50000000-0000-4000-8000-000000000167",
+    "name": "Lahcen parfumerie",
+    "latitude": 33.5860742,
+    "longitude": -7.6104111,
+    "address": "H9PQ+CRG, Boulevard d'Alsace",
+    "city": "Casablanca",
+    "country": "Morocco",
+    "phone": "07 06 82 68 87",
+    "contact_person": "",
+    "category": "Parfumerie",
+    "description": "Note: 3.5/5 (2 avis)",
+    "is_demo": false,
+    "created_by": null,
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
+  },
+  {
+    "id": "50000000-0000-4000-8000-000000000168",
+    "name": "Alrehab Parfum",
+    "latitude": 33.5900149,
+    "longitude": -7.6085399,
+    "address": "140, Rue Mohamed Smiha, Grand Casablanca, 20000",
+    "city": "Casablanca",
+    "country": "Morocco",
+    "phone": "05 22 54 00 74",
+    "contact_person": "",
+    "category": "Parfumerie",
+    "description": "Note: 4.1/5 (18 avis) — Livraison",
+    "is_demo": false,
+    "created_by": null,
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
+  },
+  {
+    "id": "50000000-0000-4000-8000-000000000169",
+    "name": "La Jolie Fragrance",
+    "latitude": 33.581956,
+    "longitude": -7.5870149,
+    "address": "A B 104",
+    "city": "Casablanca",
+    "country": "Morocco",
+    "phone": "06 48 15 33 04",
+    "contact_person": "",
+    "category": "Parfumerie",
+    "description": "Note: 2/5 (1 avis) — Livraison",
+    "is_demo": false,
+    "created_by": null,
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
+  },
+  {
+    "id": "50000000-0000-4000-8000-000000000170",
+    "name": "Zayna",
+    "latitude": 33.5934799,
+    "longitude": -7.6011774,
+    "address": "H9VX+9GW",
+    "city": "Casablanca",
+    "country": "Morocco",
+    "phone": "05 22 24 16 16",
+    "contact_person": "",
+    "category": "Parfumerie",
+    "description": "Note: 5/5 (1 avis)",
+    "is_demo": false,
+    "created_by": null,
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
+  },
+  {
+    "id": "50000000-0000-4000-8000-000000000171",
+    "name": "Parfumerie Lalla Yacout",
+    "latitude": 33.5893485,
+    "longitude": -7.6099694,
+    "address": "20090 Quartier:, 143 Av. Lalla Yacout",
+    "city": "Casablanca",
+    "country": "Morocco",
+    "phone": "05 22 45 08 70",
+    "contact_person": "",
+    "category": "Parfumerie",
+    "description": "Note: 3/5 (2 avis)",
+    "is_demo": false,
+    "created_by": null,
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
+  },
+  {
+    "id": "50000000-0000-4000-8000-000000000172",
+    "name": "Parfumerie Palais des parfums",
+    "latitude": 33.5917302,
+    "longitude": -7.614877,
+    "address": "Casablanca, Morocco",
+    "city": "Casablanca",
+    "country": "Morocco",
+    "phone": "05 22 27 02 86",
+    "contact_person": "",
+    "category": "Parfumerie",
+    "description": "Note: 4.2/5 (5 avis) — Achats en magasin",
+    "is_demo": false,
+    "created_by": null,
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
+  },
+  {
+    "id": "50000000-0000-4000-8000-000000000173",
+    "name": "Piki cos",
+    "latitude": 33.5856828,
+    "longitude": -7.6119017,
+    "address": "kissariayt Alsace num49, Boulevard d'Alsace",
+    "city": "Casablanca",
+    "country": "Morocco",
+    "phone": "06 74 06 12 82",
+    "contact_person": "",
+    "category": "Parfumerie",
+    "description": "",
+    "is_demo": false,
+    "created_by": null,
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
+  },
+  {
+    "id": "50000000-0000-4000-8000-000000000174",
+    "name": "Ennaciri parfums",
+    "latitude": 33.5922793,
+    "longitude": -7.616738,
+    "address": "71 Bd de Paris",
+    "city": "Casablanca",
+    "country": "Morocco",
+    "phone": "06 63 25 00 35",
+    "contact_person": "",
+    "category": "Parfumerie",
+    "description": "Note: 4.1/5 (20 avis) — Bon produit, mais pas en 100ml disponibles, ils ne produisent plus et.",
+    "is_demo": false,
+    "created_by": null,
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
+  },
+  {
+    "id": "50000000-0000-4000-8000-000000000175",
+    "name": "Parfumerie Idole",
+    "latitude": 33.5922731,
+    "longitude": -7.6161087,
+    "address": "73 Rue du Prince Moulay Abdellah",
+    "city": "Casablanca",
+    "country": "Morocco",
+    "phone": "05 22 47 33 78",
+    "contact_person": "",
+    "category": "Magasin de cosmétiques",
+    "description": "Note: 4.6/5 (5 avis)",
+    "is_demo": false,
+    "created_by": null,
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
+  },
+  {
+    "id": "50000000-0000-4000-8000-000000000176",
+    "name": "MAZET",
+    "latitude": 33.5860301,
+    "longitude": -7.6042159,
+    "address": "Residence Charraf, G3 Rue Bachir El Ibrahimi",
+    "city": "Casablanca",
+    "country": "Morocco",
+    "phone": "07 77 12 98 05",
+    "contact_person": "",
+    "category": "Parfumerie",
+    "description": "Note: 3.5/5 (2 avis)",
+    "is_demo": false,
+    "created_by": null,
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
+  },
+  {
+    "id": "50000000-0000-4000-8000-000000000177",
+    "name": "Parfumerie Zakaria",
+    "latitude": 33.58775,
+    "longitude": -7.616335,
+    "address": "Casablanca, Morocco",
+    "city": "Casablanca",
+    "country": "Morocco",
+    "phone": "05 22 31 62 48",
+    "contact_person": "",
+    "category": "Bd Rahal El Meskini, Borj Elyacout N?44",
+    "description": "Note: 4/5 (2 avis)",
+    "is_demo": false,
+    "created_by": null,
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
+  },
+  {
+    "id": "50000000-0000-4000-8000-000000000178",
+    "name": "Parfumerie Chipy",
+    "latitude": 33.5940533,
+    "longitude": -7.6147999,
+    "address": "36, Rue Mohamed El Qorri, Grand Casablanca, 20000, Casablanca",
+    "city": "Casablanca",
+    "country": "Morocco",
+    "phone": "05 22 27 06 61",
+    "contact_person": "",
+    "category": "Parfumerie",
+    "description": "Note: 4.3/5 (3 avis) — Livraison",
+    "is_demo": false,
+    "created_by": null,
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
+  },
+  {
+    "id": "50000000-0000-4000-8000-000000000179",
+    "name": "Oparfum",
+    "latitude": 33.5930158,
+    "longitude": -7.6165164,
+    "address": "Rue du Prince Moulay Abdellah",
+    "city": "Casablanca",
+    "country": "Morocco",
+    "phone": "06 22 65 65 58",
+    "contact_person": "",
+    "category": "Parfumerie",
+    "description": "Note: 3.3/5 (3 avis)",
+    "is_demo": false,
+    "created_by": null,
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
+  },
+  {
+    "id": "50000000-0000-4000-8000-000000000180",
+    "name": "Parfumerie des Etoiles",
+    "latitude": 33.5949066,
+    "longitude": -7.615884,
+    "address": "13,passage soumica",
+    "city": "Casablanca",
+    "country": "Morocco",
+    "phone": "06 64 13 58 58",
+    "contact_person": "",
+    "category": "Parfumerie",
+    "description": "Note: 5/5 (1 avis) — Achats en magasin",
+    "is_demo": false,
+    "created_by": null,
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
+  },
+  {
+    "id": "50000000-0000-4000-8000-000000000181",
+    "name": "Parfumerie Oscar",
+    "latitude": 33.5939934,
+    "longitude": -7.6182809,
+    "address": "H9VJ+HMX",
+    "city": "Casablanca",
+    "country": "Morocco",
+    "phone": "05 22 29 53 14",
+    "contact_person": "",
+    "category": "Parfumerie",
+    "description": "Note: 5/5 (3 avis)",
+    "is_demo": false,
+    "created_by": null,
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
+  },
+  {
+    "id": "50000000-0000-4000-8000-000000000182",
+    "name": "Parfumerie Anzi",
+    "latitude": 33.5865634,
+    "longitude": -7.6090422,
+    "address": "52, Rue De Metz, 20120 Quartier: Benjdia, Casablanca",
+    "city": "Casablanca",
+    "country": "Morocco",
+    "phone": "05 22 44 32 34",
+    "contact_person": "",
+    "category": "Parfumerie",
+    "description": "Note: 4/5 (1 avis)",
+    "is_demo": false,
+    "created_by": null,
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
+  },
+  {
+    "id": "50000000-0000-4000-8000-000000000183",
+    "name": "عطور البلغيتي",
+    "latitude": 33.5981884,
+    "longitude": -7.6197797,
+    "address": "Imp. el Karma",
+    "city": "Casablanca",
+    "country": "Morocco",
+    "phone": "06 19 17 03 64",
+    "contact_person": "",
+    "category": "Parfumerie",
+    "description": "Note: 4.7/5 (19 avis)",
+    "is_demo": false,
+    "created_by": null,
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
+  },
+  {
+    "id": "50000000-0000-4000-8000-000000000184",
+    "name": "SWISS ARABIAN TACHFINE CENTER",
+    "latitude": 33.5860169,
+    "longitude": -7.592997,
+    "address": "Bd Ibn Tachfine",
+    "city": "Casablanca",
+    "country": "Morocco",
+    "phone": "05 22 63 87 30",
+    "contact_person": "",
+    "category": "Parfumerie",
+    "description": "Note: 4.4/5 (21 avis) — Achats en magasin",
+    "is_demo": false,
+    "created_by": null,
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
+  },
+  {
+    "id": "50000000-0000-4000-8000-000000000185",
+    "name": "Parfumerie Golf",
+    "latitude": 33.5895091,
+    "longitude": -7.6105263,
+    "address": "Casablanca, Morocco",
+    "city": "Casablanca",
+    "country": "Morocco",
+    "phone": "05 22 30 37 43",
+    "contact_person": "",
+    "category": "121, Avenue Lalla Yacout, 20090 Quartier: Derb Omar, Casablanca",
+    "description": "Note: 2/5 (1 avis)",
+    "is_demo": false,
+    "created_by": null,
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
+  },
+  {
+    "id": "50000000-0000-4000-8000-000000000186",
+    "name": "Les Drugstores du Maroc Tachfine Center",
+    "latitude": 33.5894267,
+    "longitude": -7.6026609,
+    "address": "ETG C1, 37 Bd Ibn Tachfine",
+    "city": "Casablanca",
+    "country": "Morocco",
+    "phone": "07 03 01 86 23",
+    "contact_person": "",
+    "category": "Parfumerie",
+    "description": "Note: 2.3/5 (27 avis) — Achats en magasin",
+    "is_demo": false,
+    "created_by": null,
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
+  },
+  {
+    "id": "50000000-0000-4000-8000-000000000187",
+    "name": "Aux Parfums De France",
+    "latitude": 33.5949679,
+    "longitude": -7.6142329,
+    "address": "Bd Mohammed V",
+    "city": "Casablanca",
+    "country": "Morocco",
+    "phone": "05 22 22 20 10",
+    "contact_person": "",
+    "category": "Parfumerie",
+    "description": "",
+    "is_demo": false,
+    "created_by": null,
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
+  },
+  {
+    "id": "50000000-0000-4000-8000-000000000188",
+    "name": "Parfumerie Elandalouse",
+    "latitude": 33.5906139,
+    "longitude": -7.6146763,
+    "address": "36, Av. Du 11 Janvier, 11150, Sale",
+    "city": "Casablanca",
+    "country": "Morocco",
+    "phone": "05 37 78 15 82",
+    "contact_person": "",
+    "category": "Parfumerie",
+    "description": "Note: 5/5 (2 avis)",
+    "is_demo": false,
+    "created_by": null,
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
+  },
+  {
+    "id": "50000000-0000-4000-8000-000000000189",
+    "name": "Parfumerie Lhinte",
+    "latitude": 33.5943453,
+    "longitude": -7.6140644,
+    "address": "Benjdia, 50 rue d'alzace",
+    "city": "Casablanca",
+    "country": "Morocco",
+    "phone": "05 22 31 18 89",
+    "contact_person": "",
+    "category": "Parfumerie",
+    "description": "",
+    "is_demo": false,
+    "created_by": null,
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
+  },
+  {
+    "id": "50000000-0000-4000-8000-000000000190",
+    "name": "Parfumerie Marrakech",
+    "latitude": 33.598817,
+    "longitude": -7.620698,
+    "address": "46, Rue De Marrakech (Anc. M?dina)",
+    "city": "Casablanca",
+    "country": "Morocco",
+    "phone": "06 66 81 17 31",
+    "contact_person": "",
+    "category": "Parfumerie",
+    "description": "Note: 5/5 (2 avis)",
+    "is_demo": false,
+    "created_by": null,
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
+  },
+  {
+    "id": "50000000-0000-4000-8000-000000000191",
+    "name": "Parfumerie Souad",
+    "latitude": 33.5940314,
+    "longitude": -7.6244843,
+    "address": "7, Rue Abou Bakr Baklani -Ex Monge",
+    "city": "Casablanca",
+    "country": "Morocco",
+    "phone": "06 61 60 67 00",
+    "contact_person": "",
+    "category": "Parfumerie",
+    "description": "Note: 5/5 (4 avis)",
+    "is_demo": false,
+    "created_by": null,
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
+  },
+  {
+    "id": "50000000-0000-4000-8000-000000000192",
+    "name": "Heroes Parfum",
+    "latitude": 33.6012941,
+    "longitude": -7.5815172,
+    "address": "49 Rue Augustin Sourzac",
+    "city": "Casablanca",
+    "country": "Morocco",
+    "phone": "06 60 60 16 61",
+    "contact_person": "",
+    "category": "Parfumerie",
+    "description": "Note: 5/5 (8 avis)",
+    "is_demo": false,
+    "created_by": null,
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
+  },
+  {
+    "id": "50000000-0000-4000-8000-000000000193",
+    "name": "HAVEN MARKET - SCHWARZKOPF PROFESSIONAL MAROC",
+    "latitude": 33.5875482,
+    "longitude": -7.6196189,
+    "address": "1er étage, Plateaux Taoufiq, 39 Rue Omar Slaoui",
+    "city": "Casablanca",
+    "country": "Morocco",
+    "phone": "06 61 94 26 25",
+    "contact_person": "",
+    "category": "Magasin de produits de beauté",
+    "description": "Note: 4.3/5 (12 avis)",
+    "is_demo": false,
+    "created_by": null,
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
+  },
+  {
+    "id": "50000000-0000-4000-8000-000000000194",
+    "name": "Parfumerie Ahoda",
+    "latitude": 33.5848882,
+    "longitude": -7.6082468,
+    "address": "9, Rue De Metz, Quartier: Benjdia, Casablanca",
+    "city": "Casablanca",
+    "country": "Morocco",
+    "phone": "05 22 31 21 80",
+    "contact_person": "",
+    "category": "Parfumerie",
+    "description": "",
+    "is_demo": false,
+    "created_by": null,
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
+  },
+  {
+    "id": "50000000-0000-4000-8000-000000000195",
+    "name": "Accessoires Et Parfumerie Bounou",
+    "latitude": 33.5867456,
+    "longitude": -7.6091314,
+    "address": "62 Rue de Metz",
+    "city": "Casablanca",
+    "country": "Morocco",
+    "phone": "05 22 45 11 72",
+    "contact_person": "",
+    "category": "Parfumerie",
+    "description": "Note: 2/5 (1 avis)",
+    "is_demo": false,
+    "created_by": null,
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
+  },
+  {
+    "id": "50000000-0000-4000-8000-000000000196",
+    "name": "Retoucherie Parfumerie Nisrine",
+    "latitude": 33.5837323,
+    "longitude": -7.6166668,
+    "address": "17 Rue Nissrine",
+    "city": "Casablanca",
+    "country": "Morocco",
+    "phone": "07 62 45 36 28",
+    "contact_person": "",
+    "category": "Service de retouche de vêtements",
+    "description": "Note: 5/5 (1 avis)",
+    "is_demo": false,
+    "created_by": null,
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
+  },
+  {
+    "id": "50000000-0000-4000-8000-000000000197",
+    "name": "Parfumerie Elhayate",
+    "latitude": 33.5847083,
+    "longitude": -7.605637,
+    "address": "Casablanca, Morocco",
+    "city": "Casablanca",
+    "country": "Morocco",
+    "phone": "06 61 98 04 98",
+    "contact_person": "",
+    "category": "31, Av Mohamed Vi, Guelmim",
+    "description": "",
+    "is_demo": false,
+    "created_by": null,
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
+  },
+  {
+    "id": "50000000-0000-4000-8000-000000000198",
+    "name": "Parfumerie Mouda",
+    "latitude": 33.5873009,
+    "longitude": -7.5967924,
+    "address": "Casablanca, Morocco",
+    "city": "Casablanca",
+    "country": "Morocco",
+    "phone": "06 62 07 70 75",
+    "contact_person": "",
+    "category": "106, Bd. Ibn Tachfine, Essouika, 24000, El Jadida",
+    "description": "",
+    "is_demo": false,
+    "created_by": null,
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
+  },
+  {
+    "id": "50000000-0000-4000-8000-000000000199",
+    "name": "Parfumerie Santal",
+    "latitude": 33.5943782,
+    "longitude": -7.6179036,
+    "address": "8 passage tazi, Rue Allal Ben Abdellah",
+    "city": "Casablanca",
+    "country": "Morocco",
+    "phone": "05 22 47 03 26",
+    "contact_person": "",
+    "category": "Magasin de produits de beauté",
+    "description": "Livraison",
+    "is_demo": false,
+    "created_by": null,
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
+  },
+  {
+    "id": "50000000-0000-4000-8000-000000000200",
+    "name": "Prelia Maroc",
+    "latitude": 33.5874324,
+    "longitude": -7.6175223,
+    "address": "114 Av. Mers Sultan",
+    "city": "Casablanca",
+    "country": "Morocco",
+    "phone": "07 13 94 69 55",
+    "contact_person": "",
+    "category": "Parfumerie",
+    "description": "",
+    "is_demo": false,
+    "created_by": null,
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
+  },
+  {
+    "id": "50000000-0000-4000-8000-000000000201",
+    "name": "Parfumerie Elyoussfi",
+    "latitude": 33.5879544,
+    "longitude": -7.6097756,
+    "address": "67, Rue De Metz, 20120 Quartier: Benjdia, Casablanca",
+    "city": "Casablanca",
+    "country": "Morocco",
+    "phone": "05 22 54 22 52",
+    "contact_person": "",
+    "category": "Parfumerie",
+    "description": "",
+    "is_demo": false,
+    "created_by": null,
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
+  },
+  {
+    "id": "50000000-0000-4000-8000-000000000202",
+    "name": "Parfumerie Marilou",
+    "latitude": 33.5878766,
+    "longitude": -7.6169432,
+    "address": "Casablanca, Morocco",
+    "city": "Casablanca",
+    "country": "Morocco",
+    "phone": "05 22 26 79 60",
+    "contact_person": "",
+    "category": "10, Bd Rahal El Meskini, 20130 Quartier: Benjdia, Casablanca",
+    "description": "",
+    "is_demo": false,
+    "created_by": null,
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
+  },
+  {
+    "id": "50000000-0000-4000-8000-000000000203",
+    "name": "Al Waseem Shop الوسيم شوب",
+    "latitude": 33.5858783,
+    "longitude": -7.6075581,
+    "address": "H9PR+9XM, Rue de Jordanie",
+    "city": "Casablanca",
+    "country": "Morocco",
+    "phone": "05 22 30 35 97",
+    "contact_person": "",
+    "category": "Grossiste",
+    "description": "Note: 4.3/5 (12 avis)",
+    "is_demo": false,
+    "created_by": null,
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
+  },
+  {
+    "id": "50000000-0000-4000-8000-000000000204",
+    "name": "Parfumerie Ben Ali",
+    "latitude": 33.5994445,
+    "longitude": -7.6175407,
+    "address": "Boulevard Mohamed El Hansali",
+    "city": "Casablanca",
+    "country": "Morocco",
+    "phone": "05 22 47 38 26",
+    "contact_person": "",
+    "category": "Magasin",
+    "description": "Note: 4.2/5 (5 avis)",
+    "is_demo": false,
+    "created_by": null,
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
+  },
+  {
+    "id": "50000000-0000-4000-8000-000000000205",
+    "name": "Parfumerie Strasbourg",
+    "latitude": 33.5925487,
+    "longitude": -7.6116049,
+    "address": "H9VQ+296, Rue de Strasbourg",
+    "city": "Casablanca",
+    "country": "Morocco",
+    "phone": "05 22 44 05 09",
+    "contact_person": "",
+    "category": "Parfumerie",
+    "description": "",
+    "is_demo": false,
+    "created_by": null,
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
+  },
+  {
+    "id": "50000000-0000-4000-8000-000000000206",
+    "name": "Parfumerie El Jazira",
+    "latitude": 33.5932406,
+    "longitude": -7.5996043,
+    "address": "Casablanca, Morocco",
+    "city": "Casablanca",
+    "country": "Morocco",
+    "phone": "05 22 83 96 76",
+    "contact_person": "",
+    "category": "416 Bd Mohammed Vi",
+    "description": "",
+    "is_demo": false,
+    "created_by": null,
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
+  },
+  {
+    "id": "50000000-0000-4000-8000-000000000207",
+    "name": "LUX-BRAND",
+    "latitude": 33.5819293,
+    "longitude": -7.5870198,
+    "address": "A B",
+    "city": "Casablanca",
+    "country": "Morocco",
+    "phone": "06 48 15 33 04",
+    "contact_person": "",
+    "category": "Parfumerie",
+    "description": "Livraison",
+    "is_demo": false,
+    "created_by": null,
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
+  },
+  {
+    "id": "50000000-0000-4000-8000-000000000208",
+    "name": "Parfumerie La Nuit",
+    "latitude": 33.5892289,
+    "longitude": -7.6145858,
+    "address": "20, Av. Elwahda, Tetouan",
+    "city": "Casablanca",
+    "country": "Morocco",
+    "phone": "06 61 29 97 49",
+    "contact_person": "",
+    "category": "Parfumerie",
+    "description": "",
+    "is_demo": false,
+    "created_by": null,
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
+  },
+  {
+    "id": "50000000-0000-4000-8000-000000000209",
+    "name": "AKEEY",
+    "latitude": 33.593663,
+    "longitude": -7.601573,
+    "address": "27 Rue de Bapaume",
+    "city": "Casablanca",
+    "country": "Morocco",
+    "phone": "06 61 48 25 90",
+    "contact_person": "",
+    "category": "Distributeur de produits de beauté",
+    "description": "Note: 5/5 (9 avis)",
+    "is_demo": false,
+    "created_by": null,
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
+  },
+  {
+    "id": "50000000-0000-4000-8000-000000000210",
+    "name": "Droguerie Parfumerie Nourredine",
+    "latitude": 33.5936505,
+    "longitude": -7.611607,
+    "address": "H9VQ+F96, Rue Abdellah El Médiouni",
+    "city": "Casablanca",
+    "country": "Morocco",
+    "phone": "",
+    "contact_person": "",
+    "category": "Parfumerie",
+    "description": "Note: 3/5 (2 avis)",
+    "is_demo": false,
+    "created_by": null,
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
+  },
+  {
+    "id": "50000000-0000-4000-8000-000000000211",
+    "name": "Parfumerie Unic",
+    "latitude": 33.5930216,
+    "longitude": -7.6173152,
+    "address": "20080 Quartier:, 51 Rue Driss Lahrizi",
+    "city": "Casablanca",
+    "country": "Morocco",
+    "phone": "05 22 22 26 41",
+    "contact_person": "",
+    "category": "Parfumerie",
+    "description": "",
+    "is_demo": false,
+    "created_by": null,
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
+  },
+  {
+    "id": "50000000-0000-4000-8000-000000000212",
+    "name": "Parfumerie Du Passage Glaoui",
+    "latitude": 33.596457,
+    "longitude": -7.615478,
+    "address": "20000 Quartier:, 4 Passage Glaoui",
+    "city": "Casablanca",
+    "country": "Morocco",
+    "phone": "05 22 27 93 18",
+    "contact_person": "",
+    "category": "Magasin",
+    "description": "",
+    "is_demo": false,
+    "created_by": null,
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
+  },
+  {
+    "id": "50000000-0000-4000-8000-000000000213",
+    "name": "Parfumerie Tounarose",
+    "latitude": 33.5932406,
+    "longitude": -7.5996043,
+    "address": "Casablanca, Morocco",
+    "city": "Casablanca",
+    "country": "Morocco",
+    "phone": "05 22 83 75 96",
+    "contact_person": "",
+    "category": "416 Bd Mohammed Vi",
+    "description": "",
+    "is_demo": false,
+    "created_by": null,
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
+  },
+  {
+    "id": "50000000-0000-4000-8000-000000000214",
+    "name": "Fasmine mineفاس",
+    "latitude": 33.5862354,
+    "longitude": -7.6209256,
+    "address": "chez Crystalia bijoux, 16, Rue Oued Tenssift à côté du marché de, Rue d'Agadir",
+    "city": "Casablanca",
+    "country": "Morocco",
+    "phone": "",
+    "contact_person": "",
+    "category": "Parfumerie",
+    "description": "",
+    "is_demo": false,
+    "created_by": null,
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
+  },
+  {
+    "id": "50000000-0000-4000-8000-000000000215",
+    "name": "Parfumerie Agayer",
+    "latitude": 33.59288,
+    "longitude": -7.61194,
+    "address": "Rue De Strasbourg, Kiss. 15 Ramadan N?36",
+    "city": "Casablanca",
+    "country": "Morocco",
+    "phone": "05 22 44 18 92",
+    "contact_person": "",
+    "category": "Parfumerie",
+    "description": "",
+    "is_demo": false,
+    "created_by": null,
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
+  },
+  {
+    "id": "50000000-0000-4000-8000-000000000216",
+    "name": "Parfumerie Bounou Salim",
+    "latitude": 33.596457,
+    "longitude": -7.615478,
+    "address": "Casablanca, Morocco",
+    "city": "Casablanca",
+    "country": "Morocco",
+    "phone": "06 73 92 49 49",
+    "contact_person": "",
+    "category": "141, Bd Moukaouama - Ex R?sistance, Quartier: Derb Omar, Casabla",
+    "description": "",
+    "is_demo": false,
+    "created_by": null,
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
+  },
+  {
+    "id": "50000000-0000-4000-8000-000000000217",
+    "name": "Parfumerie Yassmine (Lahlou Said)",
+    "latitude": 33.598817,
+    "longitude": -7.620698,
+    "address": "126 Rue Marrakech",
+    "city": "Casablanca",
+    "country": "Morocco",
+    "phone": "05 22 49 00 56",
+    "contact_person": "",
+    "category": "Parfumerie",
+    "description": "",
+    "is_demo": false,
+    "created_by": null,
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
+  },
+  {
+    "id": "50000000-0000-4000-8000-000000000218",
+    "name": "Parfum Et Cosmétique Cleopatra",
+    "latitude": 33.592358,
+    "longitude": -7.618831,
+    "address": "Casablanca, Morocco",
+    "city": "Casablanca",
+    "country": "Morocco",
+    "phone": "06 70 87 59 06",
+    "contact_person": "",
+    "category": "Av Hassan Ii, Biougra",
+    "description": "",
+    "is_demo": false,
+    "created_by": null,
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
+  },
+  {
+    "id": "50000000-0000-4000-8000-000000000219",
+    "name": "قصة للعطور | Gissah Perfumes",
+    "latitude": 33.5826875,
+    "longitude": -7.6155625,
+    "address": "H9MM+3Q7",
+    "city": "Casablanca",
+    "country": "Morocco",
+    "phone": "06 49 95 30 32",
+    "contact_person": "",
+    "category": "Parfumerie",
+    "description": "Note: 4.6/5 (9 avis)",
+    "is_demo": false,
+    "created_by": null,
+    "created_at": "2026-12-13T21:44:39.130Z",
+    "updated_at": "2026-12-13T21:44:39.130Z"
   }
 ];
