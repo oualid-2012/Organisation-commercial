@@ -1,4 +1,5 @@
 import { createDemoDataset } from "@/lib/demo-data";
+import { PARFUMERIES_BUSINESSES } from "@/lib/parfumeries-data";
 import { getSupabaseBrowserClient } from "@/lib/supabase/client";
 import type {
   ActivityEntityType,
@@ -492,29 +493,49 @@ export class SupabaseCrmRepository implements CrmRepository {
   }
 }
 
-const LOCAL_STORAGE_KEY = "globe_crm_local_demo_v1";
+const LOCAL_STORAGE_KEY = "globe_crm_parfumeries_v2";
 
 export class LocalDemoCrmRepository implements CrmRepository {
   mode = "local-demo" as const;
 
   private demoProfile: Profile = {
     id: "demo-admin-user",
-    email: "demo-admin@globe-crm.local",
-    full_name: "Demo Admin",
+    email: "admin@globe-crm.local",
+    full_name: "Admin",
     role: "admin",
     created_at: new Date().toISOString(),
     updated_at: new Date().toISOString(),
   };
 
+  private createInitialSnapshot(): CrmSnapshot {
+    return {
+      profile: this.demoProfile,
+      businesses: PARFUMERIES_BUSINESSES,
+      orders: [],
+      notes: [],
+      activityLogs: [
+        {
+          id: "40000000-0000-4000-8000-000000000120",
+          business_id: null,
+          actor_id: this.demoProfile.id,
+          entity_type: "import",
+          entity_id: null,
+          action: "imported_excel",
+          summary: `Loaded ${PARFUMERIES_BUSINESSES.length} verified parfumeries from localisation farfumrie.xlsx`,
+          metadata: { source: "asset/localisation farfumrie.xlsx" },
+          created_at: new Date().toISOString(),
+        },
+      ],
+    };
+  }
+
   private readStore(): CrmSnapshot {
     if (typeof window === "undefined") {
-      const initial = createDemoDataset(this.demoProfile.id);
-      return { profile: this.demoProfile, ...initial };
+      return this.createInitialSnapshot();
     }
     const raw = window.localStorage.getItem(LOCAL_STORAGE_KEY);
     if (!raw) {
-      const initial = createDemoDataset(this.demoProfile.id);
-      const snap: CrmSnapshot = { profile: this.demoProfile, ...initial };
+      const snap = this.createInitialSnapshot();
       window.localStorage.setItem(LOCAL_STORAGE_KEY, JSON.stringify(snap));
       return snap;
     }
@@ -528,8 +549,7 @@ export class LocalDemoCrmRepository implements CrmRepository {
         activityLogs: parsed.activityLogs ?? [],
       };
     } catch {
-      const initial = createDemoDataset(this.demoProfile.id);
-      const snap: CrmSnapshot = { profile: this.demoProfile, ...initial };
+      const snap = this.createInitialSnapshot();
       window.localStorage.setItem(LOCAL_STORAGE_KEY, JSON.stringify(snap));
       return snap;
     }

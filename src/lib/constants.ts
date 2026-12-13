@@ -7,6 +7,13 @@ import type {
 } from "@/types/crm";
 
 export const BUSINESS_CATEGORIES = [
+  "Parfumerie",
+  "Magasin de cosmétiques",
+  "Magasin de produits de beauté",
+  "Fournisseur de produits de beauté",
+  "Boutique de santé et beauté",
+  "Distributeur de produits de beauté",
+  "Grossiste en produits de beauté",
   "Technology",
   "Logistics",
   "Retail",
@@ -21,6 +28,17 @@ export const BUSINESS_CATEGORIES = [
 ] as const;
 
 export const CATEGORY_COLORS: Record<string, string> = {
+  Parfumerie: "#00D4FF",
+  "Magasin de cosmétiques": "#EC4899",
+  "Magasin de produits de beauté": "#A855F7",
+  "Fournisseur de produits de beauté": "#3B82F6",
+  "Boutique de santé et beauté": "#14B8A6",
+  "Distributeur de produits de beauté": "#F59E0B",
+  "Grossiste en produits de beauté": "#10B981",
+  Magasin: "#38BDF8",
+  "Boutique de cadeaux": "#FB7185",
+  "Centre commercial": "#6366F1",
+  Marché: "#FBBF24",
   Technology: "#00D4FF",
   Logistics: "#3B82F6",
   Retail: "#A855F7",
@@ -93,8 +111,8 @@ export const MAP_STYLES: Record<
 };
 
 export const DEFAULT_GLOBE_CAMERA = {
-  center: [12, 24] as [number, number],
-  zoom: 1.75,
-  pitch: 0,
+  center: [-7.5, 31.8] as [number, number],
+  zoom: 4.8,
+  pitch: 18,
   bearing: 0,
 };
