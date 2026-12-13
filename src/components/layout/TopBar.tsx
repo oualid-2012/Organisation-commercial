@@ -10,10 +10,11 @@ import {
   LogOut,
   MapPin,
   Menu,
+  Moon,
   Plus,
   Search,
-  Shield,
   StickyNote,
+  Sun,
   Upload,
   X,
 } from "lucide-react";
@@ -27,6 +28,8 @@ interface TopBarProps {
   profile: Profile | null;
   isDemoMode: boolean;
   isAdmin: boolean;
+  theme: "dark" | "light";
+  onToggleTheme: () => void;
   onSelectBusiness: (business: Business, initialTab?: "overview" | "orders") => void;
   onSelectCity: (city: string) => void;
   onAddBusiness: () => void;
@@ -42,9 +45,10 @@ export function TopBar({
   onChangeView,
   businesses,
   orders,
-  profile,
   isDemoMode,
   isAdmin,
+  theme,
+  onToggleTheme,
   onSelectBusiness,
   onSelectCity,
   onAddBusiness,
@@ -123,36 +127,31 @@ export function TopBar({
 
   return (
     <header className="relative z-30 h-14 px-3 sm:px-4 glass-panel border-b border-white/10 flex items-center justify-between gap-3">
-      {/* Left: Brand + Sidebar Toggle */}
-      <div className="flex items-center gap-2.5 shrink-0">
+      {/* Left: Brand + Sidebar Toggle (only on Globe view) */}
+      <div className="flex items-center gap-2 shrink-0">
+        {activeView === "globe" && (
+          <button
+            type="button"
+            onClick={onToggleLeftSidebar}
+            className="p-2 rounded-lg bg-slate-900/70 hover:bg-slate-800 border border-white/10 text-slate-300 hover:text-white transition cursor-pointer"
+            title="Toggle Business List"
+          >
+            <Menu className="w-4 h-4" />
+          </button>
+        )}
+
         <button
           type="button"
-          onClick={onToggleLeftSidebar}
-          className="p-2 rounded-lg bg-slate-900/70 hover:bg-slate-800 border border-white/10 text-slate-300 hover:text-white transition cursor-pointer"
-          title="Toggle Business Directory"
+          onClick={() => onChangeView("globe")}
+          className="flex items-center gap-2 cursor-pointer"
         >
-          <Menu className="w-4 h-4" />
-        </button>
-
-        <div className="flex items-center gap-2">
           <div className="w-8 h-8 rounded-lg bg-gradient-to-br from-blue-600 to-cyan-400 flex items-center justify-center shadow-lg shadow-cyan-500/25">
             <Globe2 className="w-4 h-4 text-white" />
           </div>
-          <div className="hidden sm:block leading-tight">
-            <div className="font-display text-sm font-bold tracking-tight text-white">
-              Globe CRM <span className="text-cyan-400">3D</span>
-            </div>
-            <div className="text-[10px] text-slate-400">
-              Spatial Business Command
-            </div>
-          </div>
-        </div>
-
-        {isDemoMode && (
-          <span className="hidden md:inline-flex items-center px-2 py-0.5 rounded-full bg-amber-500/15 border border-amber-400/40 text-amber-300 text-[10px] font-semibold tracking-wide">
-            DEMO MODE
+          <span className="hidden sm:inline font-display text-sm font-bold tracking-tight text-white">
+            Globe <span className="text-cyan-400">3D</span>
           </span>
-        )}
+        </button>
       </div>
 
       {/* Center: Global Search */}
@@ -278,9 +277,9 @@ export function TopBar({
         )}
       </div>
 
-      {/* Right: View Switcher + Quick Actions + Auth */}
+      {/* Right: View Switcher + Quick Actions + Theme + Sign Out */}
       <div className="flex items-center gap-1.5 sm:gap-2 shrink-0">
-        <nav className="hidden lg:flex items-center gap-1 p-1 rounded-xl bg-slate-900/75 border border-white/10">
+        <nav className="flex items-center gap-1 p-1 rounded-xl bg-slate-900/75 border border-white/10">
           {navItems.map((item) => {
             const Icon = item.icon;
             const active = activeView === item.id;
@@ -289,14 +288,15 @@ export function TopBar({
                 key={item.id}
                 type="button"
                 onClick={() => onChangeView(item.id)}
-                className={`px-2.5 py-1.5 rounded-lg text-xs font-medium flex items-center gap-1.5 transition cursor-pointer ${
+                className={`px-2 sm:px-2.5 py-1.5 rounded-lg text-xs font-medium flex items-center gap-1.5 transition cursor-pointer ${
                   active
                     ? "bg-gradient-to-r from-blue-600 to-cyan-500 text-white shadow-md shadow-cyan-500/20"
                     : "text-slate-300 hover:text-white hover:bg-white/5"
                 }`}
+                title={item.label}
               >
                 <Icon className="w-3.5 h-3.5" />
-                <span>{item.label}</span>
+                <span className="hidden md:inline">{item.label}</span>
               </button>
             );
           })}
@@ -308,15 +308,16 @@ export function TopBar({
               type="button"
               onClick={onAddBusiness}
               className="px-2.5 sm:px-3 py-1.5 rounded-xl bg-gradient-to-r from-blue-600 to-cyan-500 hover:from-blue-500 hover:to-cyan-400 text-white text-xs font-semibold flex items-center gap-1.5 shadow-lg shadow-cyan-500/20 transition cursor-pointer"
+              title="Add Business"
             >
               <Plus className="w-3.5 h-3.5" />
-              <span className="hidden sm:inline">Business</span>
+              <span className="hidden sm:inline">Add</span>
             </button>
 
             <button
               type="button"
               onClick={onOpenImport}
-              className="px-2.5 py-1.5 rounded-xl bg-slate-900/80 hover:bg-slate-800 border border-white/10 text-slate-200 text-xs font-medium flex items-center gap-1.5 transition cursor-pointer"
+              className="p-1.5 sm:px-2.5 sm:py-1.5 rounded-xl bg-slate-900/80 hover:bg-slate-800 border border-white/10 text-slate-200 text-xs font-medium flex items-center gap-1.5 transition cursor-pointer"
               title="Import CSV or XLSX"
             >
               <Upload className="w-3.5 h-3.5 text-cyan-400" />
@@ -329,7 +330,7 @@ export function TopBar({
           <button
             type="button"
             onClick={() => setExportOpen((v) => !v)}
-            className="px-2.5 py-1.5 rounded-xl bg-slate-900/80 hover:bg-slate-800 border border-white/10 text-slate-200 text-xs font-medium flex items-center gap-1.5 transition cursor-pointer"
+            className="p-1.5 sm:px-2.5 sm:py-1.5 rounded-xl bg-slate-900/80 hover:bg-slate-800 border border-white/10 text-slate-200 text-xs font-medium flex items-center gap-1.5 transition cursor-pointer"
             title="Export Businesses"
           >
             <Download className="w-3.5 h-3.5 text-blue-400" />
@@ -362,30 +363,28 @@ export function TopBar({
           )}
         </div>
 
-        {/* Profile & Sign Out */}
-        <div className="hidden md:flex items-center gap-2 pl-1 border-l border-white/10">
-          <div className="flex items-center gap-1.5 px-2 py-1 rounded-lg bg-slate-900/70 border border-white/10 text-[11px]">
-            <Shield
-              className={`w-3 h-3 ${
-                isAdmin ? "text-cyan-400" : "text-slate-400"
-              }`}
-            />
-            <span className="text-slate-200 max-w-[110px] truncate">
-              {profile?.full_name || profile?.email || "User"}
-            </span>
-            <span className="px-1.5 py-0.2 rounded bg-cyan-500/15 text-cyan-300 text-[9px] uppercase font-semibold">
-              {profile?.role ?? "viewer"}
-            </span>
-          </div>
-          <button
-            type="button"
-            onClick={onSignOut}
-            className="p-1.5 rounded-lg bg-slate-900/70 hover:bg-rose-500/20 border border-white/10 text-slate-400 hover:text-rose-300 transition cursor-pointer"
-            title={isDemoMode ? "Exit Demo Mode" : "Sign Out"}
-          >
-            <LogOut className="w-3.5 h-3.5" />
-          </button>
-        </div>
+        {/* Light / Dark Mode Toggle */}
+        <button
+          type="button"
+          onClick={onToggleTheme}
+          className="p-1.5 rounded-xl bg-slate-900/80 hover:bg-slate-800 border border-white/10 text-slate-300 hover:text-cyan-400 transition cursor-pointer"
+          title={theme === "dark" ? "Switch to White Mode" : "Switch to Black Mode"}
+        >
+          {theme === "dark" ? (
+            <Sun className="w-4 h-4 text-amber-300" />
+          ) : (
+            <Moon className="w-4 h-4 text-slate-700" />
+          )}
+        </button>
+
+        <button
+          type="button"
+          onClick={onSignOut}
+          className="p-1.5 rounded-xl bg-slate-900/70 hover:bg-rose-500/20 border border-white/10 text-slate-400 hover:text-rose-400 transition cursor-pointer"
+          title={isDemoMode ? "Exit" : "Sign Out"}
+        >
+          <LogOut className="w-3.5 h-3.5" />
+        </button>
       </div>
     </header>
   );

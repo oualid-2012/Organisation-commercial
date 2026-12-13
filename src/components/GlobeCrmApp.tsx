@@ -63,6 +63,7 @@ export function GlobeCrmApp() {
   // Navigation & layout state
   const [activeView, setActiveView] = useState<ActiveView>("globe");
   const [leftSidebarOpen, setLeftSidebarOpen] = useState(true);
+  const [theme, setTheme] = useState<"dark" | "light">("dark");
   const [selectedBusinessId, setSelectedBusinessId] = useState<string | null>(
     null
   );
@@ -440,7 +441,9 @@ export function GlobeCrmApp() {
   return (
     <div
       ref={shellRef}
-      className="h-screen w-screen overflow-hidden bg-[#070B14] text-white flex flex-col select-none"
+      className={`h-screen w-screen overflow-hidden bg-[#070B14] text-white flex flex-col select-none ${
+        theme === "light" ? "light-mode" : ""
+      }`}
     >
       <TopBar
         activeView={activeView}
@@ -450,6 +453,10 @@ export function GlobeCrmApp() {
         profile={profile}
         isDemoMode={isDemoMode}
         isAdmin={isAdmin}
+        theme={theme}
+        onToggleTheme={() =>
+          setTheme((prev) => (prev === "dark" ? "light" : "dark"))
+        }
         onSelectBusiness={(b, tab) => handleSelectBusiness(b, tab ?? "overview")}
         onSelectCity={handleSelectCity}
         onAddBusiness={() => {
@@ -491,32 +498,32 @@ export function GlobeCrmApp() {
 
       {/* Main Workspace */}
       <div className="relative flex-1 flex min-h-0 overflow-hidden">
-        <LeftSidebar
-          open={leftSidebarOpen}
-          onClose={() => setLeftSidebarOpen(false)}
-          activeView={activeView}
-          onChangeView={setActiveView}
-          businesses={businesses}
-          filteredBusinesses={filteredBusinesses}
-          orders={orders}
-          notes={notes}
-          selectedBusinessId={selectedBusinessId}
-          searchTerm={searchTerm}
-          onSearchTermChange={setSearchTerm}
-          selectedCity={selectedCity}
-          onCityChange={setSelectedCity}
-          selectedCategory={selectedCategory}
-          onCategoryChange={setSelectedCategory}
-          loading={loading}
-          isAdmin={isAdmin}
-          onSelectBusiness={(b) => handleSelectBusiness(b, "overview")}
-          onAddBusiness={() => {
-            setEditingBusiness(null);
-            setPickedCoords(null);
-            setBusinessModalOpen(true);
-          }}
-          onLoadDemo={handleLoadDemo}
-        />
+        {activeView === "globe" && (
+          <LeftSidebar
+            open={leftSidebarOpen}
+            onClose={() => setLeftSidebarOpen(false)}
+            businesses={businesses}
+            filteredBusinesses={filteredBusinesses}
+            orders={orders}
+            notes={notes}
+            selectedBusinessId={selectedBusinessId}
+            searchTerm={searchTerm}
+            onSearchTermChange={setSearchTerm}
+            selectedCity={selectedCity}
+            onCityChange={setSelectedCity}
+            selectedCategory={selectedCategory}
+            onCategoryChange={setSelectedCategory}
+            loading={loading}
+            isAdmin={isAdmin}
+            onSelectBusiness={(b) => handleSelectBusiness(b, "overview")}
+            onAddBusiness={() => {
+              setEditingBusiness(null);
+              setPickedCoords(null);
+              setBusinessModalOpen(true);
+            }}
+            onLoadDemo={handleLoadDemo}
+          />
+        )}
 
         {/* Center 3D Globe + View Overlays */}
         <main className="relative flex-1 min-w-0 h-full overflow-hidden">
