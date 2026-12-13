@@ -6,6 +6,7 @@ import {
   ClipboardList,
   Copy,
   Edit3,
+  ExternalLink,
   History,
   Info,
   MapPin,
@@ -182,6 +183,16 @@ export function BusinessDetailSidebar({
             <Navigation className="w-3.5 h-3.5" />
             <span>Fly To</span>
           </button>
+          <a
+            href={`https://www.google.com/maps/search/?api=1&query=${business.latitude},${business.longitude}`}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="px-3 py-1.5 rounded-xl bg-emerald-500/15 hover:bg-emerald-500/25 border border-emerald-400/35 text-emerald-200 text-xs font-medium flex items-center justify-center gap-1.5 transition"
+            title="Open exact location in Google Maps"
+          >
+            <ExternalLink className="w-3.5 h-3.5" />
+            <span>Google Maps</span>
+          </a>
           {isAdmin && (
             <>
               <button
