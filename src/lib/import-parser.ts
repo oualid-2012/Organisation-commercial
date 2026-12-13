@@ -5,17 +5,39 @@ import type { ImportPreviewRow } from "@/types/crm";
 type RawRecord = Record<string, unknown>;
 
 const HEADER_ALIASES: Record<string, string[]> = {
-  name: ["name", "business_name", "business", "company", "company_name"],
-  phone: ["phone", "phone_number", "telephone", "tel", "mobile"],
-  address: ["address", "full_address", "street", "street_address", "location"],
-  city: ["city", "town", "municipality"],
-  country: ["country", "nation", "region"],
+  name: ["name", "nom", "business_name", "business", "company", "company_name"],
+  phone: ["phone", "phone_number", "telephone", "téléphone", "tel", "mobile"],
+  address: ["address", "adresse", "full_address", "street", "street_address", "location"],
+  city: ["city", "ville", "town", "municipality"],
+  country: ["country", "pays", "nation", "region"],
   latitude: ["latitude", "lat", "gps_lat", "y"],
   longitude: ["longitude", "lng", "lon", "long", "gps_lng", "x"],
-  category: ["category", "business_category", "sector", "industry", "type"],
+  category: ["category", "categorie", "catégorie", "business_category", "sector", "industry", "type"],
   contact_person: ["contact_person", "contact", "contact_name", "owner", "representative"],
-  description: ["description", "notes", "summary", "about"],
+  description: ["description", "notes", "summary", "about", "avis"],
+  localisation: ["localisation", "maps_url", "google_maps", "url", "link"],
 };
+
+function extractCoordsFromGoogleMapsUrl(url: string): { lat: number; lng: number } | null {
+  if (!url) return null;
+  const dMatch = url.match(/!3d(-?\d+(?:\.\d+)?)!4d(-?\d+(?:\.\d+)?)/);
+  if (dMatch) {
+    const lat = Number(dMatch[1]);
+    const lng = Number(dMatch[2]);
+    if (Number.isFinite(lat) && Number.isFinite(lng) && lat >= -90 && lat <= 90 && lng >= -180 && lng <= 180) {
+      return { lat, lng };
+    }
+  }
+  const atMatch = url.match(/@(-?\d+(?:\.\d+)?),(-?\d+(?:\.\d+)?)/);
+  if (atMatch) {
+    const lat = Number(atMatch[1]);
+    const lng = Number(atMatch[2]);
+    if (Number.isFinite(lat) && Number.isFinite(lng) && lat >= -90 && lat <= 90 && lng >= -180 && lng <= 180) {
+      return { lat, lng };
+    }
+  }
+  return null;
+}
 
 function normalizeKey(key: string): string {
   return key.trim().toLowerCase().replace(/[\s-]+/g, "_");
@@ -55,12 +77,21 @@ function mapRawRow(raw: RawRecord, rowIndex: number): ImportPreviewRow {
   const country = getField(normalized, "country");
   const rawLat = getField(normalized, "latitude");
   const rawLng = getField(normalized, "longitude");
+  const localisationUrl = getField(normalized, "localisation");
   const category = getField(normalized, "category") || "Other";
   const contact_person = getField(normalized, "contact_person");
   const description = getField(normalized, "description");
 
-  const latitude = parseCoordinate(rawLat, -90, 90);
-  const longitude = parseCoordinate(rawLng, -180, 180);
+  let latitude = parseCoordinate(rawLat, -90, 90);
+  let longitude = parseCoordinate(rawLng, -180, 180);
+
+  if ((latitude === null || longitude === null) && localisationUrl) {
+    const extracted = extractCoordsFromGoogleMapsUrl(localisationUrl);
+    if (extracted) {
+      latitude = extracted.lat;
+      longitude = extracted.lng;
+    }
+  }
 
   const missingRequired: string[] = [];
   if (!name) missingRequired.push("name");
